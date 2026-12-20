@@ -1,17 +1,17 @@
 {
   "project_name": "PaperScope",
-  "last_updated_utc": "2026-12-19T16:28:29.929571+00:00",
+  "last_updated_utc": "2026-12-20T16:45:19.980096+00:00",
   "weekly_days": 7,
   "semantic": {
     "enabled": true,
     "model": "BAAI/bge-small-en-v1.5",
     "reason": "ok"
   },
-  "full_text_analysed": 1,
-  "total_papers": 506,
+  "full_text_analysed": 2,
+  "total_papers": 511,
   "weekly_highlight_count": 10,
-  "reviews_count": 57,
-  "preprints_count": 103,
+  "reviews_count": 56,
+  "preprints_count": 101,
   "section_counts": {
     "focus": {
       "primary": 4,
@@ -19,13 +19,13 @@
       "weekly": 0
     },
     "neurodevelopment": {
-      "primary": 6,
-      "secondary": 16,
-      "weekly": 5
+      "primary": 8,
+      "secondary": 19,
+      "weekly": 7
     },
     "organelle": {
       "primary": 10,
-      "secondary": 5,
+      "secondary": 6,
       "weekly": 3
     },
     "trafficking": {
@@ -40,18 +40,18 @@
     },
     "ipsc": {
       "primary": 3,
-      "secondary": 2,
+      "secondary": 1,
       "weekly": 0
     },
     "omics": {
-      "primary": 5,
+      "primary": 4,
       "secondary": 8,
-      "weekly": 10
+      "weekly": 7
     },
     "imaging": {
       "primary": 30,
-      "secondary": 3,
-      "weekly": 2
+      "secondary": 4,
+      "weekly": 4
     },
     "analysis-tools": {
       "primary": 5,
@@ -59,19 +59,19 @@
       "weekly": 1
     },
     "signaling": {
-      "primary": 6,
+      "primary": 5,
       "secondary": 1,
-      "weekly": 5
+      "weekly": 4
     },
     "extracellular": {
       "primary": 11,
-      "secondary": 5,
+      "secondary": 4,
       "weekly": 2
     },
     "neurodegeneration": {
-      "primary": 24,
-      "secondary": 13,
-      "weekly": 12
+      "primary": 22,
+      "secondary": 14,
+      "weekly": 10
     }
   }
 }
