@@ -1,17 +1,17 @@
 {
   "project_name": "PaperScope",
-  "last_updated_utc": "2026-12-20T16:45:19.980096+00:00",
+  "last_updated_utc": "2026-12-21T20:44:46.166111+00:00",
   "weekly_days": 7,
   "semantic": {
     "enabled": true,
     "model": "BAAI/bge-small-en-v1.5",
     "reason": "ok"
   },
-  "full_text_analysed": 2,
-  "total_papers": 511,
+  "full_text_analysed": 45,
+  "total_papers": 522,
   "weekly_highlight_count": 10,
   "reviews_count": 56,
-  "preprints_count": 101,
+  "preprints_count": 98,
   "section_counts": {
     "focus": {
       "primary": 4,
@@ -19,34 +19,34 @@
       "weekly": 0
     },
     "neurodevelopment": {
-      "primary": 8,
-      "secondary": 19,
-      "weekly": 7
+      "primary": 7,
+      "secondary": 17,
+      "weekly": 6
     },
     "organelle": {
-      "primary": 10,
+      "primary": 11,
       "secondary": 6,
-      "weekly": 3
+      "weekly": 5
     },
     "trafficking": {
-      "primary": 18,
+      "primary": 19,
       "secondary": 5,
-      "weekly": 1
+      "weekly": 3
     },
     "cytoskeleton": {
-      "primary": 7,
-      "secondary": 5,
+      "primary": 8,
+      "secondary": 4,
       "weekly": 5
     },
     "ipsc": {
-      "primary": 3,
+      "primary": 13,
       "secondary": 1,
-      "weekly": 0
+      "weekly": 11
     },
     "omics": {
-      "primary": 4,
-      "secondary": 8,
-      "weekly": 7
+      "primary": 19,
+      "secondary": 4,
+      "weekly": 18
     },
     "imaging": {
       "primary": 30,
@@ -54,24 +54,24 @@
       "weekly": 4
     },
     "analysis-tools": {
-      "primary": 5,
+      "primary": 4,
       "secondary": 13,
-      "weekly": 1
+      "weekly": 0
     },
     "signaling": {
-      "primary": 5,
-      "secondary": 1,
-      "weekly": 4
+      "primary": 8,
+      "secondary": 0,
+      "weekly": 6
     },
     "extracellular": {
-      "primary": 11,
+      "primary": 12,
       "secondary": 4,
-      "weekly": 2
+      "weekly": 3
     },
     "neurodegeneration": {
-      "primary": 22,
+      "primary": 30,
       "secondary": 14,
-      "weekly": 10
+      "weekly": 30
     }
   }
 }
