@@ -1,17 +1,17 @@
 {
   "project_name": "PaperScope",
-  "last_updated_utc": "2026-12-21T20:44:46.166111+00:00",
+  "last_updated_utc": "2026-12-23T18:37:10.091118+00:00",
   "weekly_days": 7,
   "semantic": {
     "enabled": true,
     "model": "BAAI/bge-small-en-v1.5",
     "reason": "ok"
   },
-  "full_text_analysed": 45,
-  "total_papers": 522,
+  "full_text_analysed": 43,
+  "total_papers": 494,
   "weekly_highlight_count": 10,
   "reviews_count": 56,
-  "preprints_count": 98,
+  "preprints_count": 93,
   "section_counts": {
     "focus": {
       "primary": 4,
@@ -20,58 +20,58 @@
     },
     "neurodevelopment": {
       "primary": 7,
-      "secondary": 17,
-      "weekly": 6
+      "secondary": 20,
+      "weekly": 9
     },
     "organelle": {
-      "primary": 11,
-      "secondary": 6,
-      "weekly": 5
+      "primary": 9,
+      "secondary": 4,
+      "weekly": 1
     },
     "trafficking": {
-      "primary": 19,
+      "primary": 18,
       "secondary": 5,
-      "weekly": 3
+      "weekly": 1
     },
     "cytoskeleton": {
-      "primary": 8,
-      "secondary": 4,
-      "weekly": 5
+      "primary": 7,
+      "secondary": 5,
+      "weekly": 2
     },
     "ipsc": {
-      "primary": 13,
-      "secondary": 1,
-      "weekly": 11
+      "primary": 4,
+      "secondary": 3,
+      "weekly": 3
     },
     "omics": {
-      "primary": 19,
-      "secondary": 4,
-      "weekly": 18
+      "primary": 11,
+      "secondary": 7,
+      "weekly": 8
     },
     "imaging": {
       "primary": 30,
       "secondary": 4,
-      "weekly": 4
+      "weekly": 3
     },
     "analysis-tools": {
-      "primary": 4,
+      "primary": 6,
       "secondary": 13,
-      "weekly": 0
+      "weekly": 2
     },
     "signaling": {
-      "primary": 8,
-      "secondary": 0,
-      "weekly": 6
+      "primary": 2,
+      "secondary": 1,
+      "weekly": 1
     },
     "extracellular": {
       "primary": 12,
       "secondary": 4,
-      "weekly": 3
+      "weekly": 1
     },
     "neurodegeneration": {
-      "primary": 30,
-      "secondary": 14,
-      "weekly": 30
+      "primary": 22,
+      "secondary": 16,
+      "weekly": 9
     }
   }
 }
