@@ -252,10 +252,9 @@ const PROFILE = {
     },
   ],
 };
-const BRIEFING =
-  "https://raw.githubusercontent.com/PMLLancao/PMpapers/main/data/briefing.json";
-const META =
-  "https://raw.githubusercontent.com/PMLLancao/PMpapers/main/data/meta.json";
+// Load the deployed, same-origin feed. A service worker can cache these stable URLs.
+const BRIEFING = "../data/briefing.json";
+const META = "../data/meta.json";
 const STORE = "paperscope-hosted-v2";
 const REASONS = [
   "Wrong section",
@@ -267,10 +266,18 @@ const REASONS = [
   "Bad journal/source",
   "Other",
 ];
-let state = JSON.parse(
-  localStorage.getItem(STORE) ||
-    '{"tab":"weekly","view":"best","q":"","saved":[],"likes":[],"dislikes":[],"reports":[],"expanded":{},"ui32":true}',
-);
+const DEFAULT_STATE = () => ({tab:"weekly", view:"best", q:"", saved:[], likes:[],
+  dislikes:[], reports:[], expanded:{}, ui32:true});
+function readState() {
+  try {
+    const stored = JSON.parse(localStorage.getItem(STORE) || "null");
+    return stored && typeof stored === "object" && !Array.isArray(stored)
+      ? Object.assign(DEFAULT_STATE(), stored) : DEFAULT_STATE();
+  } catch (_) {
+    return DEFAULT_STATE();
+  }
+}
+let state = readState();
 // One-time move to the new default view; saved papers, likes and reports are kept.
 if (!state.ui32) {
   state.view = "best";
@@ -280,6 +287,21 @@ if (!state.ui32) {
   if (!Array.isArray(state[k])) state[k] = [];
 });
 state.expanded = state.expanded || {};
+// Keep enough metadata to render a saved paper after it leaves the daily feed.
+state.savedPapers = Object.assign(Object.create(null), state.savedPapers || {});
+function rememberSaved() {
+  const selected = new Set(state.saved);
+  for (const p of papers) {
+    const key = pid(p);
+    if (selected.has(key)) state.savedPapers[key] = p;
+  }
+  for (const key of Object.keys(state.savedPapers))
+    if (!selected.has(key)) delete state.savedPapers[key];
+}
+function savedList() {
+  const current = new Map(papers.map(p => [pid(p), p]));
+  return state.saved.map(key => current.get(key) || state.savedPapers[key]).filter(Boolean);
+}
 state.seen = state.seen || {};
 let firstVisit = !Object.keys(state.seen).length;
 function markSeen() {
@@ -351,7 +373,12 @@ const $ = (s) => document.querySelector(s),
         })[c],
     );
 function persist() {
-  localStorage.setItem(STORE, JSON.stringify(state));
+  try {
+    localStorage.setItem(STORE, JSON.stringify(state));
+    return true;
+  } catch (_) {
+    return false;
+  }
 }
 function pid(p) {
   return String(p.pmid || p.doi || p.url || p.title);
@@ -502,7 +529,10 @@ function whyShown(p, id) {
   return bits.join(" · ");
 }
 function listFor(id) {
-  if (id === "saved") return papers.filter((p) => state.saved.includes(pid(p)));
+  if (id === "saved") {
+    const q = norm(state.q);
+    return savedList().filter(p => !q || norm(txt(p)).includes(q));
+  }
   let items = [];
   if (id === "weekly") items = briefing.top10_weekly || [];
   else if (id === "reviews") {
@@ -647,11 +677,13 @@ function render() {
       : "");
   $("#content").innerHTML = shown.length
     ? `<div class="paper-list">${shown.map((p) => makeCard(p, state.tab)).join("")}</div>${items.length > visible ? `<button class="btn more" id="moreBtn">${showAll ? "Show top papers" : "Show queue (" + items.length + ")"}</button>` : ""}`
-    : `<div class="empty">No papers in this view passed PaperScope’s relevance and quality checks yet. Sections are never padded with weak or off-topic papers; try “Best papers” or check back after the next daily update.</div>`;
+    : state.tab === "saved"
+      ? '<div class="empty">No saved papers match this view. Save papers from the briefing to keep them here.</div>'
+      : `<div class="empty">No papers in this view passed PaperScope’s relevance and quality checks yet. Sections are never padded with weak or off-topic papers; try “Best papers” or check back after the next daily update.</div>`;
   if (shown.length)
     $("#content").insertAdjacentHTML(
       "beforeend",
-      `<div class="section-tools"><button class="btn" id="exportSection">Export these ${shown.length} to Zotero (RIS)</button><a class="btn" href="../data/feeds/${state.tab}.xml" target="_blank" rel="noopener">RSS feed for this section</a></div>`,
+      `<div class="section-tools"><button class="btn" id="exportSection">Export these ${shown.length} to Zotero (RIS)</button>${state.tab === "saved" ? "" : `<a class="btn" href="../data/feeds/${state.tab}.xml" target="_blank" rel="noopener">RSS feed for this section</a>`}</div>`,
     );
   let es = $("#exportSection");
   if (es) es.onclick = () => downloadRis(shown, "paperscope-" + state.tab);
@@ -669,7 +701,7 @@ function handleAction(e) {
   let b = e.currentTarget,
     key = b.dataset.id,
     a = b.dataset.a,
-    p = papers.find((x) => pid(x) === key);
+    p = papers.find((x) => pid(x) === key) || state.savedPapers[key];
   if (!p) {
     toast("Paper feedback could not be matched. Refreshing…");
     load(true);
@@ -679,9 +711,12 @@ function handleAction(e) {
     state.saved = state.saved.includes(key)
       ? state.saved.filter((x) => x !== key)
       : state.saved.concat(key);
-    persist();
+    if (state.saved.includes(key)) state.savedPapers[key] = p;
+    else delete state.savedPapers[key];
+    const stored = persist();
     render();
-    toast(state.saved.includes(key) ? "Saved for later" : "Removed from saved");
+    toast(!stored ? "Changed for this session only: device storage is unavailable"
+      : state.saved.includes(key) ? "Saved for later" : "Removed from saved");
     return;
   }
   if (a === "dislike") {
@@ -820,52 +855,88 @@ function flattenBriefing(b) {
   ((b.preprints || {}).papers || []).forEach(add);
   return out;
 }
+let loadSequence = 0;
+function updateFeedStatus(cached, checkFailed = false) {
+  const d = briefing.generated_at_utc ? new Date(briefing.generated_at_utc) : null;
+  const validDate = d && Number.isFinite(d.getTime());
+  $("#updated").textContent = (validDate ? "Updated " + d.toLocaleString()
+    : "Prepared briefing loaded") + (cached ? " · cached" : "");
+  let warn = [];
+  if (cached) warn.push("Showing the last available briefing while offline.");
+  if (checkFailed) warn.push("Could not check for an update; the previous briefing is still displayed.");
+  if (validDate && Date.now() - d.getTime() > 48 * 3600000)
+    warn.push("This briefing is " + Math.floor((Date.now() - d.getTime()) / 86400000)
+      + " days old. The daily literature update has not succeeded since.");
+  if (meta.semantic && meta.semantic.enabled === false)
+    warn.push("Topic-definition ranking was unavailable in the last update; papers are ranked by keyword rules only.");
+  $("#notice").hidden = !warn.length;
+  $("#notice").textContent = warn.join(" ");
+  $("#paperTotal").textContent = ((briefing.meta || {}).total_unique_papers || papers.length) + " indexed papers";
+}
 async function load(manual = false) {
+  const sequence = ++loadSequence;
   if (manual) toast("Checking prepared feed…");
   try {
-    let stamp = "?t=" + Date.now(),
-      r = await Promise.all([
-        fetch(BRIEFING + stamp, { cache: "no-store" }),
-        fetch(META + stamp, { cache: "no-store" }),
-      ]);
-    if (!r[0].ok) throw Error("briefing unavailable");
-    briefing = await r[0].json();
+    const [b, m] = await Promise.allSettled([
+      fetch(BRIEFING, { cache: "no-store" }),
+      fetch(META, { cache: "no-store" }),
+    ]);
+    if (b.status !== "fulfilled" || !b.value.ok) throw Error("briefing unavailable");
+    const briefingForCache = b.value.clone();
+    const next = await b.value.json();
+    if (!next || !next.generated_at_utc || !Array.isArray(next.top10_weekly)
+      || !next.sections || typeof next.sections !== "object") throw Error("invalid briefing");
+    let nextMeta = {}, metaForCache = null;
+    if (m.status === "fulfilled" && m.value.ok) {
+      try {
+        metaForCache = m.value.clone();
+        nextMeta = await m.value.json();
+      } catch (_) { /* briefing remains authoritative */ }
+    }
+    if (sequence !== loadSequence) return;
+    briefing = next;
     papers = flattenBriefing(briefing);
+    // Pages publishes these files together; ignore inconsistent metadata during a refresh.
+    meta = nextMeta.last_updated_utc === next.generated_at_utc ? nextMeta : {};
+    rememberSaved();
     markSeen();
-    meta = r[1].ok ? await r[1].json() : {};
-    let d = briefing.generated_at_utc
-      ? new Date(briefing.generated_at_utc)
-      : meta.last_updated_utc
-        ? new Date(meta.last_updated_utc)
-        : null;
-    $("#updated").textContent =
-      d && !isNaN(d)
-        ? "Updated " + d.toLocaleString()
-        : "Prepared briefing loaded";
-    let warn = [];
-    if (d && !isNaN(d) && Date.now() - d.getTime() > 48 * 3600000)
-      warn.push(
-        "This briefing is " +
-          Math.round((Date.now() - d.getTime()) / 86400000) +
-          " days old: the daily update has not run successfully since. Papers shown may be out of date.",
-      );
-    if (meta.semantic && meta.semantic.enabled === false)
-      warn.push(
-        "Topic-definition ranking was unavailable in the last update; papers are ranked by keyword rules only.",
-      );
-    $("#notice").hidden = !warn.length;
-    $("#notice").textContent = warn.join(" ");
-    $("#paperTotal").textContent =
-      (meta.total_papers || papers.length) + " indexed papers";
+    const cached = b.value.headers.get("X-PaperScope-Cache") === "offline";
+    updateFeedStatus(cached);
     render();
-    if (manual) toast("Briefing refreshed");
-  } catch (e) {
-    $("#updated").textContent = "Feed unavailable";
-    $("#content").innerHTML =
-      '<div class="empty">PaperScope could not load the structured briefing. Try Check latest again when online.</div>';
+    // The first load may precede service-worker control. Cache its validated response too.
+    if (!cached && "caches" in window) {
+      try {
+        const cache = await caches.open("paperscope-v9");
+        if (sequence === loadSequence) {
+          await cache.put(new URL(BRIEFING, location.href).href, briefingForCache);
+          if (metaForCache && meta.last_updated_utc)
+            await cache.put(new URL(META, location.href).href, metaForCache);
+        }
+      } catch (_) { /* an online read remains successful even without storage */ }
+    }
+    if (manual) toast(cached ? "Showing cached briefing" : "Briefing refreshed");
+  } catch (_) {
+    if (sequence !== loadSequence) return;
+    if (briefing.generated_at_utc) {
+      updateFeedStatus(false, true);
+      render();
+      if (manual) toast("Update unavailable; previous briefing kept");
+    } else {
+      $("#updated").textContent = "Feed unavailable";
+      renderTabs();
+      if (state.saved.length) {
+        state.tab = "saved";
+        render();
+      } else {
+        $("#content").innerHTML =
+          '<div class="empty">PaperScope could not load the structured briefing. Try Check latest again when online.</div>';
+      }
+    }
   }
 }
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+// Ensure first visits with a failed network request can still access saved reading.
+renderTabs();
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 load();
 
 

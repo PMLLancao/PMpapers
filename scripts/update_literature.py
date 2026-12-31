@@ -1,6 +1,7 @@
 import os, json, re, time, html as htmlmod, xml.etree.ElementTree as ET
 from pathlib import Path
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 import requests
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -66,17 +67,50 @@ HIGH_REVIEW = [
 def norm(x):
     return re.sub(r"[^a-z0-9]+"," ",str(x or "").lower()).strip()
 
-def safe_get(url, params=None, timeout=60):
-    err=None
-    for attempt in range(3):
+class SourceUnavailable(RuntimeError):
+    """A required source failed. Let the run fail before publishing any new feed."""
+
+
+def _retry_after(response, fallback):
+    if response is None:
+        return fallback
+    value = response.headers.get("Retry-After")
+    if not value:
+        return fallback
+    try:
+        delay = float(value)
+    except (ValueError, TypeError):
         try:
-            r=session.get(url,params=params,timeout=timeout)
-            r.raise_for_status()
-            return r
-        except requests.RequestException as e:
-            err=e
-            time.sleep(1.5*(attempt+1))
-    raise err
+            delay = (parsedate_to_datetime(value) - datetime.now(timezone.utc)).total_seconds()
+        except (ValueError, TypeError, OverflowError):
+            return fallback
+    # A long server-requested wait is safer to defer to the next workflow than to ignore.
+    return max(fallback, delay)
+
+
+def safe_get(url, params=None, timeout=60):
+    """Retry transient HTTP failures, never silently turn an outage into an empty feed."""
+    delays = (5, 15, 45)
+    source = url.split("?", 1)[0]  # never include API keys or query parameters in logs
+    for attempt in range(len(delays) + 1):
+        response = None
+        try:
+            response = session.get(url, params=params, timeout=timeout)
+            response.raise_for_status()
+            return response
+        except requests.RequestException as error:
+            response = error.response if error.response is not None else response
+            status = response.status_code if response is not None else None
+            retryable = (status in (408, 429) or (status is not None and 500 <= status < 600)
+                         or (status is None and isinstance(error, (requests.ConnectionError, requests.Timeout))))
+            reason = f"HTTP {status}" if status is not None else type(error).__name__
+            if not retryable or attempt == len(delays):
+                raise SourceUnavailable(f"{source}: {reason}; update aborted; previous feed kept.") from None
+            wait = _retry_after(response, delays[attempt])
+            if wait > 120:
+                raise SourceUnavailable(f"{source}: {reason}; server requested a long retry delay; previous feed kept.") from None
+            print(f"{source}: {reason}; retry {attempt + 1}/{len(delays)} in {wait:g}s", flush=True)
+            time.sleep(wait)
 
 def pause():
     time.sleep(0.12 if api_key else 0.36)
@@ -84,7 +118,10 @@ def pause():
 def pubmed_search(term, retmax, reldate):
     p={"db":"pubmed","term":term,"retmax":retmax,"retmode":"json","sort":"pub date","reldate":reldate,"datetype":"pdat"}
     if api_key:p["api_key"]=api_key
-    ids=safe_get(EUTIL+"esearch.fcgi",p).json().get("esearchresult",{}).get("idlist",[])
+    result = safe_get(EUTIL+"esearch.fcgi",p).json().get("esearchresult",{})
+    ids = result.get("idlist")
+    if not isinstance(ids, list) or result.get("ERROR"):
+        raise SourceUnavailable("PubMed search returned an invalid result; previous feed kept.")
     pause()
     return ids
 
@@ -121,6 +158,8 @@ def fetch_pubmed(ids, section, lane):
         p={"db":"pubmed","id":",".join(chunk),"retmode":"xml"}
         if api_key:p["api_key"]=api_key
         root=ET.fromstring(safe_get(EUTIL+"efetch.fcgi",p,90).text);pause()
+        if root.tag != "PubmedArticleSet" or root.find(".//ERROR") is not None:
+            raise SourceUnavailable("PubMed fetch returned an invalid article set; previous feed kept.")
         for art in root.findall(".//PubmedArticle"):
             te=art.find(".//ArticleTitle")
             title="".join(te.itertext()).strip() if te is not None else ""
@@ -843,10 +882,15 @@ def retrieve_preprints():
         # Europe PMC indexes bioRxiv/medRxiv preprints and lets us enforce dates.
         query = f'SRC:PPR AND FIRST_PDATE:[{start} TO {end}] AND ({q["europepmc"]})'
         params = {"query": query, "format": "json", "pageSize": 30, "resultType": "core", "sort": "FIRST_PDATE_D desc"}
-        try: data = safe_get(EPMC, params).json()
-        except Exception as e:
-            print("preprint search skipped", sec, e); continue
-        for it in data.get("resultList", {}).get("result", []):
+        data = safe_get(EPMC, params).json()
+        results = data.get("resultList", {}).get("result")
+        if not isinstance(results, list):
+            # Europe PMC can omit resultList for a valid zero-hit query.
+            if data.get("hitCount") == 0:
+                results = []
+            else:
+                raise SourceUnavailable("Europe PMC returned an invalid preprint result; previous feed kept.")
+        for it in results:
             d = (it.get("firstPublicationDate") or it.get("firstIndexDate") or "")[:10]
             clean = lambda x: re.sub(r"\s+", " ", htmlmod.unescape(re.sub(r"<[^>]+>", "", x or ""))).strip()
             p = {"title": clean(it.get("title")), "abstract": clean(it.get("abstractText")),
@@ -1289,3 +1333,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

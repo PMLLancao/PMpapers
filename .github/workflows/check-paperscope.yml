@@ -1,0 +1,38 @@
+name: Check PaperScope
+
+on:
+  pull_request:
+    paths:
+      - "scripts/**"
+      - "config/**"
+      - "tests/**"
+      - "paperscope/**"
+      - ".github/workflows/check-paperscope.yml"
+  push:
+    paths:
+      - "scripts/**"
+      - "config/**"
+      - "tests/**"
+      - "paperscope/**"
+      - ".github/workflows/check-paperscope.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PAPERSCOPE_SEMANTIC: "0"
+      PAPERSCOPE_FULLTEXT: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - run: python tests/test_gates.py
+      - run: python tests/test_reliability.py
+      - run: node tests/test_frontend.cjs
