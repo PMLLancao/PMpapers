@@ -1,17 +1,17 @@
 {
   "project_name": "PaperScope",
-  "last_updated_utc": "2026-12-28T21:56:27.354115+00:00",
+  "last_updated_utc": "2026-12-31T19:16:44.486319+00:00",
   "weekly_days": 7,
   "semantic": {
     "enabled": true,
     "model": "BAAI/bge-small-en-v1.5",
     "reason": "ok"
   },
-  "full_text_analysed": 43,
+  "full_text_analysed": 35,
   "total_papers": 499,
   "weekly_highlight_count": 10,
-  "reviews_count": 53,
-  "preprints_count": 87,
+  "reviews_count": 60,
+  "preprints_count": 102,
   "section_counts": {
     "focus": {
       "primary": 4,
@@ -19,59 +19,59 @@
       "weekly": 0
     },
     "neurodevelopment": {
-      "primary": 7,
-      "secondary": 22,
-      "weekly": 14
+      "primary": 4,
+      "secondary": 18,
+      "weekly": 8
     },
     "organelle": {
-      "primary": 10,
-      "secondary": 4,
-      "weekly": 2
+      "primary": 8,
+      "secondary": 5,
+      "weekly": 0
     },
     "trafficking": {
       "primary": 18,
       "secondary": 5,
-      "weekly": 1
+      "weekly": 0
     },
     "cytoskeleton": {
-      "primary": 4,
-      "secondary": 5,
-      "weekly": 1
+      "primary": 6,
+      "secondary": 3,
+      "weekly": 2
     },
     "ipsc": {
-      "primary": 10,
-      "secondary": 2,
-      "weekly": 4
+      "primary": 7,
+      "secondary": 3,
+      "weekly": 6
     },
     "omics": {
-      "primary": 7,
-      "secondary": 8,
-      "weekly": 10
+      "primary": 9,
+      "secondary": 7,
+      "weekly": 9
     },
     "imaging": {
       "primary": 30,
       "secondary": 6,
-      "weekly": 4
+      "weekly": 2
     },
     "analysis-tools": {
-      "primary": 5,
-      "secondary": 13,
+      "primary": 4,
+      "secondary": 11,
       "weekly": 2
     },
     "signaling": {
-      "primary": 2,
-      "secondary": 2,
-      "weekly": 2
+      "primary": 4,
+      "secondary": 3,
+      "weekly": 4
     },
     "extracellular": {
-      "primary": 12,
-      "secondary": 4,
+      "primary": 11,
+      "secondary": 3,
       "weekly": 0
     },
     "neurodegeneration": {
-      "primary": 25,
-      "secondary": 16,
-      "weekly": 10
+      "primary": 23,
+      "secondary": 18,
+      "weekly": 9
     }
   }
 }

@@ -1,41 +1,29 @@
 {
-  "generated_at_utc": "2026-12-28T21:56:27.354115+00:00",
+  "generated_at_utc": "2026-12-31T19:16:44.486319+00:00",
   "weekly_top10": [
     {
-      "title": "A framework for the organization of microtubules in developing neurons.",
-      "date": "2026-12-21",
-      "journal": "PLoS computational biology",
-      "section": "cytoskeleton"
-    },
-    {
-      "title": "Accurate and fast segmentation of filaments and membranes in micrographs and tomograms with TARDIS-EM.",
-      "date": "2026-12-21",
-      "journal": "Nature methods",
-      "section": "analysis-tools"
-    },
-    {
-      "title": "Multi-proteomics of α-synuclein, Vps35, and Lrrk2 and CRISPR survival screens identify Stxbp1 as a modifier of dopamine neuron vulnerability.",
-      "date": "2026-12-21",
-      "journal": "Cell reports",
-      "section": "neurodegeneration"
-    },
-    {
-      "title": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis.",
-      "date": "2026-12-23",
-      "journal": "Nature",
-      "section": "organelle"
-    },
-    {
-      "title": "Alpha-synuclein pathology deposition and early non-prion-like diffusion drive basal ganglia dyshomeostasis before retrograde neurodegeneration.",
-      "date": "2026-12-23",
-      "journal": "Experimental neurology",
-      "section": "neurodegeneration"
-    },
-    {
-      "title": "Multimodal ageing signatures identify prediagnostic brain ageing and proteomic biomarkers in multiple sclerosis.",
-      "date": "2026-12-26",
-      "journal": "Brain : a journal of neurology",
+      "title": "Compartment-resolved proteomics of the human insula reveals splicing, translational, and mitochondrial changes in alcohol use disorder.",
+      "date": "2026-12-28",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
       "section": "omics"
+    },
+    {
+      "title": "A multi-tissue genomic resource for amyotrophic lateral sclerosis.",
+      "date": "2026-12-30",
+      "journal": "Cell",
+      "section": "neurodegeneration"
+    },
+    {
+      "title": "Synchronizing Differentiation Factors Modulate Transcriptional Dynamics and Cortical Subtype Specification in Human iPSCs.",
+      "date": "2026-12-30",
+      "journal": "Stem cells (Dayton, Ohio)",
+      "section": "ipsc"
+    },
+    {
+      "title": "PI3K signalling as a candidate link between cerebellar growth scaling, circuit calibration and disease.",
+      "date": "2026-12-29",
+      "journal": "Brain : a journal of neurology",
+      "section": "signaling"
     },
     {
       "title": "Validation of robust reference genes for circadian RT-qPCR analysis in human iPSC-derived neural progenitor cells.",
@@ -44,22 +32,34 @@
       "section": "ipsc"
     },
     {
-      "title": "The single-cell transcriptomic and chromatin accessibility landscape of primate organogenesis in cynomolgus monkey.",
-      "date": "2026-12-24",
-      "journal": "Developmental cell",
-      "section": "omics"
+      "title": "Plasminogen activator inhibitor-1 links atherosclerosis to Alzheimer's disease pathology through impaired fibrinolysis.",
+      "date": "2026-12-29",
+      "journal": "The Journal of biological chemistry",
+      "section": "neurodegeneration"
     },
     {
-      "title": "Automatic localisation of cells in hydrogel-based 3D cell cultures through brightfield Z-stack microscopy.",
-      "date": "2026-12-24",
-      "journal": "Journal of microscopy",
+      "title": "A StarDist-Based Quantitative Microscopy Workflow for Lipid Droplet Segmentation and Morphometry in Confocal Fluorescence Images.",
+      "date": "2026-12-28",
+      "journal": "Microscopy research and technique",
       "section": "analysis-tools"
     },
     {
-      "title": "Patient-derived retinal organoids carrying the RS1 variants p.E72K and exon 3 deletion show impaired photoreceptor development.",
+      "title": "WAVE-family scaffold proteins regulate the gephyrin-dependent formation of inhibitory synapses.",
+      "date": "2026-12-30",
+      "journal": "Life science alliance",
+      "section": "cytoskeleton"
+    },
+    {
+      "title": "ABCA7 deficiency compromises astrocytic lipid homeostasis and impairs neuronal support.",
+      "date": "2026-12-28",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "section": "omics"
+    },
+    {
+      "title": "Biomechanical determinants of region-specific diffuse axonal injury under combined translational-rotational loading in a rat model.",
       "date": "2026-12-24",
-      "journal": "Disease models & mechanisms",
-      "section": "ipsc"
+      "journal": "Experimental neurology",
+      "section": "neurodevelopment"
     }
   ],
   "sections": {
@@ -115,15 +115,10 @@
     },
     "neurodevelopment": {
       "title": "Neurodevelopmental Disorders & Rare Diseases",
-      "primary_count": 7,
-      "secondary_count": 22,
-      "weekly_count": 14,
+      "primary_count": 4,
+      "secondary_count": 18,
+      "weekly_count": 8,
       "top_primary": [
-        {
-          "title": "The 16p11.2 microdeletion exacerbates neurodevelopmental alterations induced by early-life microbiome perturbation.",
-          "date": "2026-12-01",
-          "journal": "iScience"
-        },
         {
           "title": "Biomechanical determinants of region-specific diffuse axonal injury under combined translational-rotational loading in a rat model.",
           "date": "2026-12-24",
@@ -133,16 +128,6 @@
           "title": "The Cxcl14 chemokine defines pioneer axon guidance and early circuit assembly in the inner ear.",
           "date": "2026-11-11",
           "journal": "The Journal of cell biology"
-        },
-        {
-          "title": "Auditory sustained brain activity defines neurodevelopmental disorder subgroups with distinct genomic and language profiles.",
-          "date": "2026-11-27",
-          "journal": "iScience"
-        },
-        {
-          "title": "Reduced thalamic inhibition underlies prosocial helping deficits in a genetic mouse model of autism.",
-          "date": "2026-11-25",
-          "journal": "Current biology : CB"
         },
         {
           "title": "Altered stability of dynamic functional architecture in the co-occurrence of autism spectrum disorder and attention-deficit/hyperactivity disorder.",
@@ -162,29 +147,9 @@
           "journal": "Autism research : official journal of the International Society for Autism Research"
         },
         {
-          "title": "Effect of different periods of enriched environment on autism-like behaviors and hippocampal claudin expression in maternally separated mice.",
-          "date": "2026-12-21",
-          "journal": "Progress in neuro-psychopharmacology & biological psychiatry"
-        },
-        {
           "title": "Adhesion dysfunction links microglial impairment to autism-like phenotypes.",
           "date": "2026-12-24",
           "journal": "Brain, behavior, and immunity"
-        },
-        {
-          "title": "CHD1L as a Novel Gene Associated With Epilepsy and Neurodevelopmental Disorder.",
-          "date": "2026-12-22",
-          "journal": "American journal of medical genetics. Part A"
-        },
-        {
-          "title": "What Sukhareva Saw: Spiky Profiles, False Dichotomies, and the Case for a Regulatory Architecture of Autism.",
-          "date": "2026-12-22",
-          "journal": "Autism in adulthood"
-        },
-        {
-          "title": "Establishment and Characterization of an Intestinal Organoid Model System Derived from Children with Autism Spectrum Disorder and Gastrointestinal Symptoms.",
-          "date": "2026-12-23",
-          "journal": "American journal of physiology. Gastrointestinal and liver physiology"
         },
         {
           "title": "Developmental Delay in Attaining Adult Levels of Motor Excitability in Children and Adolescents With Tourette Syndrome: A Mega-Analysis Study.",
@@ -192,23 +157,38 @@
           "journal": "Journal of the American Academy of Child and Adolescent Psychiatry"
         },
         {
-          "title": "An inserted Alu-derived RNA repeat sequesters NOVA2, impairs neurodevelopmental alternative splicing and disrupts iron location.",
-          "date": "2026-12-23",
-          "journal": "RNA (New York, N.Y.)"
+          "title": "Maternal immune activation imprints postnatal Treg insufficiency driving meningeal neuroinflammation and reversible autistic behaviors in mice and humans.",
+          "date": "2026-12-28",
+          "journal": "Brain, behavior, and immunity"
+        },
+        {
+          "title": "SHANK3 drives abnormal neurodevelopment in iPSC-derived 2D and 3D brain models of Phelan-McDermid Syndrome.",
+          "date": "2026-11-07",
+          "journal": "Neuroscience letters"
+        },
+        {
+          "title": "Brain functional mediation of vitamin D and development in children with autism spectrum disorder.",
+          "date": "2026-10-09",
+          "journal": "Psychiatry research"
+        },
+        {
+          "title": "Altered toll-like receptor expression in autism spectrum disorder: Evidence from mRNA and serum protein analyses.",
+          "date": "2026-10-05",
+          "journal": "Journal of psychiatric research"
+        },
+        {
+          "title": "Identifying the Potential Role of Missense KIRREL3 Variants in Neurodevelopmental Phenotypes: A Case Series.",
+          "date": "2026-08-13",
+          "journal": "American journal of medical genetics. Part A"
         }
       ]
     },
     "organelle": {
       "title": "Lysosomes, Endosomes & Lysosomal Stress/Repair",
-      "primary_count": 10,
-      "secondary_count": 4,
-      "weekly_count": 2,
+      "primary_count": 8,
+      "secondary_count": 5,
+      "weekly_count": 0,
       "top_primary": [
-        {
-          "title": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis.",
-          "date": "2026-12-23",
-          "journal": "Nature"
-        },
         {
           "title": "Spatial regulation of lysosomal vesicle acidification along the axon via mRAVE-dependent v-ATPase assembly.",
           "date": "2026-12-04",
@@ -220,19 +200,14 @@
           "journal": "Traffic (Copenhagen, Denmark)"
         },
         {
-          "title": "Mitochondrial ROS and delayed autophagosome formation limit optineurin-mediated mitophagy in neurons.",
-          "date": "2026-12-21",
-          "journal": "The Journal of cell biology"
-        },
-        {
-          "title": "MCOLN1/TRPML1 regulates lysosomal acidification through Ca2+-CAMK2/CaMKII-DMXL1-mediated V-ATPase assembly in cellular and mouse models of Alzheimer disease.",
-          "date": "2026-11-26",
-          "journal": "Autophagy"
-        },
-        {
           "title": "IL17A disrupts autophagy-lysosomal function and lysosome reformation through the GSK3B-TFE3 signaling pathway in Huntington disease.",
           "date": "2026-08-18",
           "journal": "Autophagy"
+        },
+        {
+          "title": "Mitochondrial ROS and delayed autophagosome formation limit optineurin-mediated mitophagy in neurons.",
+          "date": "2026-12-21",
+          "journal": "The Journal of cell biology"
         },
         {
           "title": "Megalin deficiency perturbs retinal homeostasis and photoreceptor outer segment processing in the retinal pigment epithelium.",
@@ -243,6 +218,16 @@
           "title": "Sequalae and reversal of age-dependent alterations in mitochondrial dynamics via autophagy enhancement in reprogrammed human neurons.",
           "date": "2026-08-23",
           "journal": "Autophagy"
+        },
+        {
+          "title": "Autolysosomal enhancer GHF201 attenuates pathophysiology in a mucopolysaccharidosis type I mouse model.",
+          "date": "2026-10-07",
+          "journal": "Life science alliance"
+        },
+        {
+          "title": "CROP2, a Retriever-PROPPIN complex mediating protein export from endosomes to the plasma membrane in human cells.",
+          "date": "2026-07-24",
+          "journal": "eLife"
         }
       ],
       "top_secondary": [
@@ -265,6 +250,11 @@
           "title": "AMPK-associated modulation of lysosomal-autophagic activities in iPSC-derived neural cells from neuronopathic Gaucher disease patients: A potential treatment of Gaucher disease.",
           "date": "2026-12-07",
           "journal": "European journal of pharmacology"
+        },
+        {
+          "title": "The redox-autophagic clearance hypothesis in ADHD: a critical evidence map and a testable core extension framework.",
+          "date": "2026-12-15",
+          "journal": "Frontiers in molecular neuroscience"
         }
       ]
     },
@@ -272,7 +262,7 @@
       "title": "Intracellular Trafficking & Organelle Transport",
       "primary_count": 18,
       "secondary_count": 5,
-      "weekly_count": 1,
+      "weekly_count": 0,
       "top_primary": [
         {
           "title": "Multi-proteomics of α-synuclein, Vps35, and Lrrk2 and CRISPR survival screens identify Stxbp1 as a modifier of dopamine neuron vulnerability.",
@@ -345,14 +335,24 @@
     },
     "cytoskeleton": {
       "title": "Cytoskeleton in Neurons & Organelle Biology",
-      "primary_count": 4,
-      "secondary_count": 5,
-      "weekly_count": 1,
+      "primary_count": 6,
+      "secondary_count": 3,
+      "weekly_count": 2,
       "top_primary": [
         {
           "title": "A framework for the organization of microtubules in developing neurons.",
           "date": "2026-12-21",
           "journal": "PLoS computational biology"
+        },
+        {
+          "title": "WAVE-family scaffold proteins regulate the gephyrin-dependent formation of inhibitory synapses.",
+          "date": "2026-12-30",
+          "journal": "Life science alliance"
+        },
+        {
+          "title": "A practical schematic guide for interpreting autophagic flux using MAP1LC3/LC3 and SQSTM1/p62.",
+          "date": "2026-12-29",
+          "journal": "Autophagy"
         },
         {
           "title": "Kinesin-3 KIF1A functions as a diligent worker and its functionality is regulated by the ubiquitin-proteasome system.",
@@ -372,16 +372,6 @@
       ],
       "top_secondary": [
         {
-          "title": "Mechanical Softening of Microtubules by TRIM46.",
-          "date": "2026-12-14",
-          "journal": "Biomacromolecules"
-        },
-        {
-          "title": "Resonance assignment of the actin-binding segment of synaptopodin.",
-          "date": "2026-12-14",
-          "journal": "Biomolecular NMR assignments"
-        },
-        {
           "title": "Structure of the mammalian transition zone microtubule doublet reveals a selective portal for motor entry into cilia.",
           "date": "2026-12-15",
           "journal": "Nature structural & molecular biology"
@@ -400,10 +390,15 @@
     },
     "ipsc": {
       "title": "Human iPSC Neural Models",
-      "primary_count": 10,
-      "secondary_count": 2,
-      "weekly_count": 4,
+      "primary_count": 7,
+      "secondary_count": 3,
+      "weekly_count": 6,
       "top_primary": [
+        {
+          "title": "Synchronizing Differentiation Factors Modulate Transcriptional Dynamics and Cortical Subtype Specification in Human iPSCs.",
+          "date": "2026-12-30",
+          "journal": "Stem cells (Dayton, Ohio)"
+        },
         {
           "title": "Validation of robust reference genes for circadian RT-qPCR analysis in human iPSC-derived neural progenitor cells.",
           "date": "2026-12-24",
@@ -415,64 +410,59 @@
           "journal": "Disease models & mechanisms"
         },
         {
-          "title": "Neurogenin-3 drives glutamatergic differentiation through a distinct molecular trajectory in human iPSC-derived neurons.",
-          "date": "2026-12-04",
-          "journal": "iScience"
+          "title": "ABCA7 deficiency compromises astrocytic lipid homeostasis and impairs neuronal support.",
+          "date": "2026-12-28",
+          "journal": "Proceedings of the National Academy of Sciences of the United States of America"
         },
         {
-          "title": "Mutant Huntingtin disrupts global DNA methylation in human iPSC-derived cerebral organoids.",
-          "date": "2026-12-04",
-          "journal": "Cell reports"
+          "title": "Vascular-perfusable human 3D brain-on-chip.",
+          "date": "2026-12-29",
+          "journal": "Proceedings of the National Academy of Sciences of the United States of America"
         },
         {
-          "title": "A patient-derived ZC3HAV1 variant reveals a critical role for ZAP in anti-VZV immunity.",
-          "date": "2026-12-23",
-          "journal": "Cell reports"
+          "title": "KIF1A-Mediated Axonal Transport of Netrin-1 in iPSC-Derived Human Forebrain Neurons.",
+          "date": "2026-09-26",
+          "journal": "Cytoskeleton (Hoboken, N.J.)"
         },
         {
-          "title": "A human iPS cell line for ready-to-use human iAstrocytes that support human neurons.",
-          "date": "2026-11-25",
-          "journal": "iScience"
-        },
-        {
-          "title": "STAT3 regulates basal cell identity and morphogenesis during early esophageal development.",
-          "date": "2026-12-04",
-          "journal": "Cell reports"
-        },
-        {
-          "title": "High-throughput screening of patient iPSC-derived neurons identifies the gut microbial metabolites that attenuate Alzheimer's disease pathology.",
-          "date": "2026-11-23",
-          "journal": "Cell reports"
+          "title": "Sequalae and reversal of age-dependent alterations in mitochondrial dynamics via autophagy enhancement in reprogrammed human neurons.",
+          "date": "2026-08-23",
+          "journal": "Autophagy"
         }
       ],
       "top_secondary": [
         {
-          "title": "Characterization of human iPSC-derived Nogo-A knockout midbrain neurons.",
-          "date": "2026-12-22",
-          "journal": "Brain research"
+          "title": "Transplantation of Human Induced Pluripotent Stem Cell (hiPSC)-Derived Motor Cortical Neurons Promotes Long-Term Neuroanatomical Reconstruction of Motor Cortical Pathways After Traumatic Brain Injury.",
+          "date": "2026-12-31",
+          "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)"
         },
         {
           "title": "Axon initial segment barrier dysfunction impairs nbM-cortical cholinergic projections in Down syndrome human PSC-derived assembloids.",
           "date": "2026-12-18",
           "journal": "Science China. Life sciences"
+        },
+        {
+          "title": "SHANK3 drives abnormal neurodevelopment in iPSC-derived 2D and 3D brain models of Phelan-McDermid Syndrome.",
+          "date": "2026-11-07",
+          "journal": "Neuroscience letters"
         }
       ]
     },
     "omics": {
       "title": "Omics & Datasets",
-      "primary_count": 7,
-      "secondary_count": 8,
-      "weekly_count": 10,
+      "primary_count": 9,
+      "secondary_count": 7,
+      "weekly_count": 9,
       "top_primary": [
         {
-          "title": "Multimodal ageing signatures identify prediagnostic brain ageing and proteomic biomarkers in multiple sclerosis.",
-          "date": "2026-12-26",
-          "journal": "Brain : a journal of neurology"
+          "title": "Compartment-resolved proteomics of the human insula reveals splicing, translational, and mitochondrial changes in alcohol use disorder.",
+          "date": "2026-12-28",
+          "journal": "Proceedings of the National Academy of Sciences of the United States of America"
         },
         {
-          "title": "The single-cell transcriptomic and chromatin accessibility landscape of primate organogenesis in cynomolgus monkey.",
-          "date": "2026-12-24",
-          "journal": "Developmental cell"
+          "title": "ABCA7 deficiency compromises astrocytic lipid homeostasis and impairs neuronal support.",
+          "date": "2026-12-28",
+          "journal": "Proceedings of the National Academy of Sciences of the United States of America"
         },
         {
           "title": "Multi-proteomics of α-synuclein, Vps35, and Lrrk2 and CRISPR survival screens identify Stxbp1 as a modifier of dopamine neuron vulnerability.",
@@ -480,19 +470,24 @@
           "journal": "Cell reports"
         },
         {
-          "title": "Spatial and single-nucleus transcriptomic analysis of long non-coding RNAs in Alzheimer's disease.",
-          "date": "2026-11-28",
-          "journal": "iScience"
+          "title": "A multi-tissue genomic resource for amyotrophic lateral sclerosis.",
+          "date": "2026-12-30",
+          "journal": "Cell"
         },
         {
-          "title": "Sex divergent responses to microglial depletion suggest distinct regulatory dependencies in the aged brain.",
-          "date": "2026-12-22",
-          "journal": "Communications biology"
+          "title": "Plasminogen activator inhibitor-1 links atherosclerosis to Alzheimer's disease pathology through impaired fibrinolysis.",
+          "date": "2026-12-29",
+          "journal": "The Journal of biological chemistry"
         },
         {
-          "title": "CNNreg: a convolutional neural network-based regression framework for bulk RNA-seq deconvolution.",
-          "date": "2026-12-24",
-          "journal": "Bioinformatics (Oxford, England)"
+          "title": "Nucleus accumbens transcriptional networks converge on a shared program associated with stress resilience in male and female mice.",
+          "date": "2026-12-30",
+          "journal": "Proceedings of the National Academy of Sciences of the United States of America"
+        },
+        {
+          "title": "Functional transcriptomic profile of mouse controlled cortical impact model of post-traumatic epilepsy with robust spontaneous recurrent seizures.",
+          "date": "2026-11-21",
+          "journal": "Experimental neurology"
         },
         {
           "title": "Parkinson's disease-linked D620N mutation selectively alters the brain-specific protein interactome of VPS35.",
@@ -502,29 +497,19 @@
       ],
       "top_secondary": [
         {
-          "title": "Integrated single-cell and spatial transcriptomics reveals that modulating microglial efferocytosis promotes functional recovery after spinal cord injury.",
-          "date": "2026-12-25",
-          "journal": "International journal of biological macromolecules"
+          "title": "Multi-Omics Analyses Identify Ceramide-Associated MAG Downregulation in Oligodendrocyte Dysfunction in Alzheimer's Disease.",
+          "date": "2026-12-31",
+          "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology"
         },
         {
-          "title": "Multiome profiling reveals astrocyte and neuroendocrine targets of prenatal acoustic programming in zebra finch embryos.",
-          "date": "2026-12-23",
-          "journal": "The Journal of experimental biology"
+          "title": "Integrative Transcriptomic Analysis Reveals Disease-Associated Cellular States and Intercellular Communication Networks in Alzheimer's Disease.",
+          "date": "2026-12-29",
+          "journal": "Computational and structural biotechnology journal"
         },
         {
-          "title": "STIMA: An R Package for Image-based Spatial Transcriptomics Alignment.",
-          "date": "2026-12-26",
-          "journal": "Genomics, proteomics & bioinformatics"
-        },
-        {
-          "title": "Kynurenine pathway metabolomics in heatstroke: a validated LC-MS/MS method reveals compartment-specific neurochemical disruption in a murine model.",
-          "date": "2026-12-23",
-          "journal": "Journal of thermal biology"
-        },
-        {
-          "title": "Effects of semaglutide on cerebrospinal fluid immune-cell signatures and Alzheimer's disease biomarkers: results from a 12-week exploratory phase 3b multi-omics immunophenotyping study.",
-          "date": "2026-12-24",
-          "journal": "EBioMedicine"
+          "title": "Comparative metabolomic profiling of brain responses and analysis of nursing behavior in honey bees (Apis mellifera) exposed to coumaphos and fipronil.",
+          "date": "2026-12-30",
+          "journal": "Ecotoxicology and environmental safety"
         },
         {
           "title": "Integrated proteomics and PTM analysis reveal early molecular connectivity alterations in congenital Zika syndrome mice models.",
@@ -540,6 +525,11 @@
           "title": "Transcriptomic and neurochemical architecture of visual cortical dysfunction in diabetic retinopathy.",
           "date": "2026-12-07",
           "journal": "Neuroreport"
+        },
+        {
+          "title": "Multivariate genome-wide association study of cardiometabolic diseases reveals shared genetic architecture and enhances risk prediction through integrated polygenic and proteomic risk scores.",
+          "date": "2026-11-26",
+          "journal": "Metabolism: clinical and experimental"
         }
       ]
     },
@@ -547,7 +537,7 @@
       "title": "Microscopy & Imaging",
       "primary_count": 30,
       "secondary_count": 6,
-      "weekly_count": 4,
+      "weekly_count": 2,
       "top_primary": [
         {
           "title": "Three-dimensional multi-target super-resolution microscopy of cells using Metal-Induced Energy Transfer and DNA-PAINT.",
@@ -558,11 +548,6 @@
           "title": "Simultaneous in vivo two-photon calcium imaging and high-density flexible-electrode recordings.",
           "date": "2026-12-10",
           "journal": "Cell reports methods"
-        },
-        {
-          "title": "Systematic evaluation of super-resolution methods in spatial transcriptomics.",
-          "date": "2026-12-21",
-          "journal": "Nature methods"
         },
         {
           "title": "Depth-enhanced molecular imaging with two-photon oblique plane microscopy.",
@@ -585,12 +570,22 @@
           "journal": "Science advances"
         },
         {
+          "title": "Systematic evaluation of super-resolution methods in spatial transcriptomics.",
+          "date": "2026-12-21",
+          "journal": "Nature methods"
+        },
+        {
           "title": "Space-time light-sheet microscopy.",
           "date": "2026-08-17",
           "journal": "Nature communications"
         }
       ],
       "top_secondary": [
+        {
+          "title": "A StarDist-Based Quantitative Microscopy Workflow for Lipid Droplet Segmentation and Morphometry in Confocal Fluorescence Images.",
+          "date": "2026-12-28",
+          "journal": "Microscopy research and technique"
+        },
         {
           "title": "Protocol for imaging and analyzing the synaptic coverage of astrocytes with super-resolution STED microscopy in mouse brain slices.",
           "date": "2026-10-21",
@@ -607,11 +602,6 @@
           "journal": "Small methods"
         },
         {
-          "title": "Integration of Optical Tweezers-Assisted Confocal Imaging and Activity-Enhanced NIR Light-Responsive CRISPR/Cas13a Biosensing Enables Precise Real-Time In Situ Analysis of a Single Live Suspension Cell.",
-          "date": "2026-12-28",
-          "journal": "ACS sensors"
-        },
-        {
           "title": "Hour-Scale STED Nanoscopy of Intracellular Organelle-Protein Dynamics Enabled by Probes with Synergizing Self-Propagating Photoactivation and ROS-Scavenging.",
           "date": "2026-12-08",
           "journal": "Analytical chemistry"
@@ -625,8 +615,8 @@
     },
     "analysis-tools": {
       "title": "Analysis Software & Tools",
-      "primary_count": 5,
-      "secondary_count": 13,
+      "primary_count": 4,
+      "secondary_count": 11,
       "weekly_count": 2,
       "top_primary": [
         {
@@ -638,11 +628,6 @@
           "title": "Microbial cell-adaptive segmentation in quantitative phase imaging.",
           "date": "2026-11-30",
           "journal": "PLoS computational biology"
-        },
-        {
-          "title": "Automatic localisation of cells in hydrogel-based 3D cell cultures through brightfield Z-stack microscopy.",
-          "date": "2026-12-24",
-          "journal": "Journal of microscopy"
         },
         {
           "title": "The people behind the papers - Pavel Tomancak and Jean-Yves Tinevez.",
@@ -657,9 +642,19 @@
       ],
       "top_secondary": [
         {
+          "title": "A StarDist-Based Quantitative Microscopy Workflow for Lipid Droplet Segmentation and Morphometry in Confocal Fluorescence Images.",
+          "date": "2026-12-28",
+          "journal": "Microscopy research and technique"
+        },
+        {
           "title": "A Validated Interactive Google Colab Workflow for Segmentation and Quantitative Analysis of Multiplex Immunofluorescence and Chromogenic Immunohistochemistry.",
           "date": "2026-12-05",
           "journal": "Bio-protocol"
+        },
+        {
+          "title": "Large dataset cell morphology dynamic acquisition via an adapted document scanner for machine learning enabled autonomous discovery.",
+          "date": "2026-12-30",
+          "journal": "PloS one"
         },
         {
           "title": "Benchmarking cell segmentation in two Spatialomics platforms with open-source software.",
@@ -682,16 +677,6 @@
           "journal": "Bio-protocol"
         },
         {
-          "title": "Comparison of manual counting with two rule-based image analysis programs, ImageJ and CellProfiler, for quantitative analysis of c-Fos immunohistochemical positivity in rat brainstem sections.",
-          "date": "2026-09-17",
-          "journal": "Biotechnic & histochemistry : official publication of the Biological Stain Commission"
-        },
-        {
-          "title": "Ask Before You Look: A conversational multi-level pathology segmentation framework.",
-          "date": "2026-10-29",
-          "journal": "Medical image analysis"
-        },
-        {
           "title": "Semi-Automated Workflow for Segmenting and Quantifying Ribosomes in Electron Tomograms of High-Pressure Frozen and Resin-Embedded Samples.",
           "date": "2026-11-20",
           "journal": "Bio-protocol"
@@ -700,13 +685,23 @@
     },
     "signaling": {
       "title": "Signaling, Small GTPases & Regulatory Proteins",
-      "primary_count": 2,
-      "secondary_count": 2,
-      "weekly_count": 2,
+      "primary_count": 4,
+      "secondary_count": 3,
+      "weekly_count": 4,
       "top_primary": [
+        {
+          "title": "PI3K signalling as a candidate link between cerebellar growth scaling, circuit calibration and disease.",
+          "date": "2026-12-29",
+          "journal": "Brain : a journal of neurology"
+        },
         {
           "title": "Norepinephrine modulates the microglial response and protects against MPTP-induced Parkinson's disease pathology through regulation of the PI3K/AKT/mTOR pathway.",
           "date": "2026-10-07",
+          "journal": "Experimental neurology"
+        },
+        {
+          "title": "Endogenous vasoactive intestinal peptide in the medial prefrontal cortex modulates methamphetamine-induced behavioral alterations in association with PKA-CREB-BDNF signaling.",
+          "date": "2026-11-30",
           "journal": "Experimental neurology"
         },
         {
@@ -717,21 +712,26 @@
       ],
       "top_secondary": [
         {
+          "title": "Maternal diabetes impairs cerebellar development through dysregulation of autophagy and PI3K/mTOR signaling in neonatal rats.",
+          "date": "2026-12-29",
+          "journal": "Physiology & behavior"
+        },
+        {
           "title": "STING and mitochondrial dynamics disorder in acetamiprid induced neuroinflammation.",
           "date": "2026-12-27",
           "journal": "Toxicology"
         },
         {
-          "title": "Modulatory effect of acarbose on dimethyl fumarate in multiple sclerosis: A potential role of gut-brain axis in restoring PI3k/Akt-Nrf2 signaling pathway.",
-          "date": "2026-12-21",
-          "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie"
+          "title": "TBK1-associated ALS in a Norwegian population-based cohort.",
+          "date": "2026-12-31",
+          "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration"
         }
       ]
     },
     "extracellular": {
       "title": "Extracellular Vesicles & Lysosomal Secretion",
-      "primary_count": 12,
-      "secondary_count": 4,
+      "primary_count": 11,
+      "secondary_count": 3,
       "weekly_count": 0,
       "top_primary": [
         {
@@ -782,11 +782,6 @@
           "journal": "Autophagy reports"
         },
         {
-          "title": "Crosstalk between exosomes and cellular senescence: A core vicious loop promoting α-synuclein pathology in Parkinson's disease.",
-          "date": "2026-09-30",
-          "journal": "Neural regeneration research"
-        },
-        {
           "title": "Activated Neutrophil-Derived Exosome Facilitates Hemorrhagic Transformation in Female Ischemic Stroke Mice by Regulating the TRIM56/TLR2/MAPKs Signal Transduction.",
           "date": "2026-12-01",
           "journal": "CNS neuroscience & therapeutics"
@@ -800,29 +795,24 @@
     },
     "neurodegeneration": {
       "title": "Neurodegeneration",
-      "primary_count": 25,
-      "secondary_count": 16,
-      "weekly_count": 10,
+      "primary_count": 23,
+      "secondary_count": 18,
+      "weekly_count": 9,
       "top_primary": [
+        {
+          "title": "A multi-tissue genomic resource for amyotrophic lateral sclerosis.",
+          "date": "2026-12-30",
+          "journal": "Cell"
+        },
         {
           "title": "Multi-proteomics of α-synuclein, Vps35, and Lrrk2 and CRISPR survival screens identify Stxbp1 as a modifier of dopamine neuron vulnerability.",
           "date": "2026-12-21",
           "journal": "Cell reports"
         },
         {
-          "title": "Alpha-synuclein pathology deposition and early non-prion-like diffusion drive basal ganglia dyshomeostasis before retrograde neurodegeneration.",
-          "date": "2026-12-23",
-          "journal": "Experimental neurology"
-        },
-        {
-          "title": "The cognitive-behavioural architecture of amyotrophic lateral sclerosis.",
-          "date": "2026-12-26",
-          "journal": "Brain : a journal of neurology"
-        },
-        {
-          "title": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis.",
-          "date": "2026-12-23",
-          "journal": "Nature"
+          "title": "Plasminogen activator inhibitor-1 links atherosclerosis to Alzheimer's disease pathology through impaired fibrinolysis.",
+          "date": "2026-12-29",
+          "journal": "The Journal of biological chemistry"
         },
         {
           "title": "Exosome-associated cargo is linked to familial Alzheimer's disease-associated phenotypes in vitro.",
@@ -830,22 +820,32 @@
           "journal": "Disease models & mechanisms"
         },
         {
+          "title": "Repeated low-intensity focused ultrasound combined with microbubbles induces microglial profile changes in the TgF344-AD rat model of Alzheimer's disease.",
+          "date": "2026-12-30",
+          "journal": "Experimental neurology"
+        },
+        {
           "title": "Circulating L1CAM-Enriched Extracellular Vesicle miR-190 b-5p Distinguishes Alzheimer's Disease from Other Dementias.",
           "date": "2026-12-14",
           "journal": "Molecular neurobiology"
         },
         {
-          "title": "MCOLN1/TRPML1 regulates lysosomal acidification through Ca2+-CAMK2/CaMKII-DMXL1-mediated V-ATPase assembly in cellular and mouse models of Alzheimer disease.",
-          "date": "2026-11-26",
-          "journal": "Autophagy"
-        },
-        {
           "title": "The deubiquitinase OTUD1 aggravated dopaminergic neurodegeneration in Parkinson's disease model by promoting the degradation of Parkin.",
           "date": "2026-10-27",
+          "journal": "Experimental neurology"
+        },
+        {
+          "title": "HIV-1 Tat drives genotype-dependent neuroimmune programs that promote Parkinson Disease-like neurodegeneration in the hSNCAA53TGba1 mouse model.",
+          "date": "2026-11-04",
           "journal": "Experimental neurology"
         }
       ],
       "top_secondary": [
+        {
+          "title": "TBK1-associated ALS in a Norwegian population-based cohort.",
+          "date": "2026-12-31",
+          "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration"
+        },
         {
           "title": "Rapamycin enhances synaptic and cognitive function via brain-derived neurotrophic factor-tropomyosin receptor kinase B signaling in an experimental Alzheimer's disease model.",
           "date": "2026-12-22",
@@ -862,36 +862,31 @@
           "journal": "Neuropharmacology"
         },
         {
-          "title": "Hdac6 deletion protects the aging cystic fibrosis mouse brain from tauopathy and cognitive decline.",
-          "date": "2026-12-22",
-          "journal": "Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics"
+          "title": "Multi-Omics Analyses Identify Ceramide-Associated MAG Downregulation in Oligodendrocyte Dysfunction in Alzheimer's Disease.",
+          "date": "2026-12-31",
+          "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology"
         },
         {
-          "title": "Effects of semaglutide on cerebrospinal fluid immune-cell signatures and Alzheimer's disease biomarkers: results from a 12-week exploratory phase 3b multi-omics immunophenotyping study.",
-          "date": "2026-12-24",
-          "journal": "EBioMedicine"
+          "title": "Clinical and Biofluid Correlates of Motor Unit Number Estimation in Amyotrophic Lateral Sclerosis.",
+          "date": "2026-12-30",
+          "journal": "Annals of clinical and translational neurology"
+        },
+        {
+          "title": "Radiation-Induced Cellular Senescence and Alzheimer's Disease: Mechanisms and Therapeutic Potential.",
+          "date": "2026-12-29",
+          "journal": "Current Alzheimer research"
         },
         {
           "title": "Isolated Axoplasm from Squid and Pathogenic Mechanisms in Amyotrophic Lateral Sclerosis.",
           "date": "2026-10-13",
           "journal": "Journal of visualized experiments : JoVE"
-        },
-        {
-          "title": "Translation Limitations of Preclinical Models in Alzheimer's Disease: Mechanistic Gaps and Emerging Human-Relevant Platforms.",
-          "date": "2026-12-24",
-          "journal": "Current pharmaceutical design"
-        },
-        {
-          "title": "Mechanistic Insights into cGAS-STING Pathway in Parkinson's Disease: From Pathogenic Drivers to Therapeutic Implications.",
-          "date": "2026-12-23",
-          "journal": "Current neuropharmacology"
         }
       ]
     }
   },
   "reviews": {
-    "primary_count": 15,
-    "secondary_count": 38,
+    "primary_count": 16,
+    "secondary_count": 44,
     "top_primary": [
       {
         "title": "Niemann-Pick type C disease: a window into shared mechanisms of lipid and endosomal-lysosomal dysfunction in neurodegenerative disorders.",
@@ -904,11 +899,6 @@
         "journal": "Autophagy"
       },
       {
-        "title": "Cytoskeleton-Chromatin Coupling at the Nuclear Interface Shapes Genome Organization and Transcription: From Established Consensus to Emerging Avenues in Neural Research.",
-        "date": "2026-12-01",
-        "journal": "Journal of neurochemistry"
-      },
-      {
         "title": "From insulin resistance to neurovascular breakdown: mTOR signaling as a convergence point in Alzheimer's disease.",
         "date": "2026-11-11",
         "journal": "Neuroscience"
@@ -919,9 +909,9 @@
         "journal": "Journal of cell science"
       },
       {
-        "title": "Quinolinic acid as a central immunometabolic mediator of inflammation, neurodegeneration, and disease pathogenesis.",
-        "date": "2026-11-12",
-        "journal": "Neuroscience"
+        "title": "A pH Compass Steers Endosomal and Phagosomal Transport.",
+        "date": "2026-12-30",
+        "journal": "The Journal of biological chemistry"
       },
       {
         "title": "Photobiomodulation in Parkinson's disease: From pathogenesis to intervention.",
@@ -942,11 +932,16 @@
         "title": "Microglial lipid droplet and mitochondrial crosstalk after spinal cord injury with proposed links to ferroptosis and STING signaling.",
         "date": "2026-11-27",
         "journal": "Neuroscience"
+      },
+      {
+        "title": "From metabolic dysfunction to neurodegeneration: mechanisms and hierarchical candidate biomarkers in diabetes-associated cognitive impairment.",
+        "date": "2026-11-04",
+        "journal": "Experimental neurology"
       }
     ]
   },
   "preprints": {
-    "count": 87,
+    "count": 102,
     "top": [
       {
         "title": "Pathogenic MAPK8IP3 variants drive distinct motor and behavioral phenotypes in humans and mice",
@@ -957,12 +952,46 @@
         ]
       },
       {
-        "title": "A mouse model of Marbach–Schaaf neurodevelopmental syndrome reveals impaired PKA-dependent synaptic plasticity and cognitive rescue by phosphodiesterase inhibition",
-        "date": "2026-12-21",
+        "title": "S2Q: An integrated platform for single-cell segmentation and quantitative image analysis",
+        "date": "2026-12-30",
         "journal": "bioRxiv / preprint",
         "sections": [
-          "neurodevelopment",
-          "signaling"
+          "analysis-tools"
+        ]
+      },
+      {
+        "title": "Microtubule Associated Protein Tau Regulation of PI3K/Akt Survival Signaling in Neurons",
+        "date": "2026-12-30",
+        "journal": "bioRxiv / preprint",
+        "sections": [
+          "cytoskeleton",
+          "signaling",
+          "neurodegeneration"
+        ]
+      },
+      {
+        "title": "CHCHD10 upregulation drives motor neuron degeneration in SOD1-ALS through a shared disease pathway",
+        "date": "2026-12-30",
+        "journal": "bioRxiv / preprint",
+        "sections": [
+          "neurodegeneration"
+        ]
+      },
+      {
+        "title": "TDP-43 and ELAVL3 Loss-of-function forms a Feed-forward Cascade Amplifying Neurodegeneration",
+        "date": "2026-12-26",
+        "journal": "bioRxiv / preprint",
+        "sections": [
+          "ipsc",
+          "neurodegeneration"
+        ]
+      },
+      {
+        "title": "PTPRM is essential for synaptic maturation in neurons, and its loss of function underlies neurodevelopmental disorders",
+        "date": "2026-12-29",
+        "journal": "bioRxiv / preprint",
+        "sections": [
+          "neurodevelopment"
         ]
       },
       {
@@ -982,11 +1011,20 @@
         ]
       },
       {
-        "title": "Autism: From Behavioral Syndrome to Systemic Biological Disorder—Communication II. The Autistic Brain: Dynamic Neurobiological Remodeling in a Systemic Context",
-        "date": "2026-12-16",
+        "title": "Investigating vesicular dynamics in cytotoxic T lymphocytes using lattice-light sheet microscopy",
+        "date": "2026-12-30",
         "journal": "bioRxiv / preprint",
         "sections": [
-          "neurodevelopment"
+          "imaging"
+        ]
+      },
+      {
+        "title": "Benchmarking Deuterated TMTpro Proteomics on the Orbitrap Tribrid Apex MultiOmics Mass Spectrometer Reveals Complementary Strategies for Quantifying Motor Neuron Differentiation",
+        "date": "2026-12-22",
+        "journal": "bioRxiv / preprint",
+        "sections": [
+          "ipsc",
+          "omics"
         ]
       },
       {
@@ -1004,55 +1042,6 @@
         "journal": "bioRxiv / preprint",
         "sections": [
           "cytoskeleton"
-        ]
-      },
-      {
-        "title": "The C9orf72-SMCR8 complex acts as a RAB5 GAP to coordinate endosomal maturation and restrain small extracellular vesicle release",
-        "date": "2026-12-09",
-        "journal": "bioRxiv / preprint",
-        "sections": [
-          "trafficking",
-          "neurodegeneration",
-          "extracellular",
-          "organelle"
-        ]
-      },
-      {
-        "title": "Parkinson’s disease-associated VPS35 D620N alters antigen-presentation machinery, inflammatory responses, and lipid homeostasis in human iPSC-derived microglia",
-        "date": "2026-12-07",
-        "journal": "bioRxiv / preprint",
-        "sections": [
-          "ipsc",
-          "neurodegeneration",
-          "trafficking"
-        ]
-      },
-      {
-        "title": "Transient association of the microtubule-branching factor augmin with the Retromer-demarcated endosomal retrieval subdomain",
-        "date": "2026-12-03",
-        "journal": "bioRxiv / preprint",
-        "sections": [
-          "organelle",
-          "trafficking",
-          "cytoskeleton"
-        ]
-      },
-      {
-        "title": "Rare protein-disrupting variants in NPY5R, DLGAP1 and MAPK8IP3 segregate with OCD in two multiplex pedigrees.",
-        "date": "2026-04-22",
-        "journal": "medRxiv : the preprint server for health sciences",
-        "sections": [
-          "focus"
-        ]
-      },
-      {
-        "title": "Anti-Parkinsonian Drugs Rescue Locomotor Deficits in JIP3 Knockout Zebrafish: Implications for Treating Patients with MAPK8IP3 -related Neurodevelopmental Disorders",
-        "date": "2025-02-06",
-        "journal": "bioRxiv / preprint",
-        "sections": [
-          "focus",
-          "neurodevelopment",
-          "neurodegeneration"
         ]
       }
     ]
@@ -1101,52 +1090,60 @@
       }
     },
     "neurodevelopment": {
-      "topic not central": {
-        "count": 51,
-        "examples": [
-          "Cerebellar Ataxia due to Novel SPTAN1 Variant in Active-Duty Service Member.",
-          "Pre-Existing Serotonergic Pathways Guide the Navigation of Developing Serotonergic Axons.",
-          "Combined Olfactory Bulb Area and Brain Volumetry for Differentiating Parkinson's Disease from Atypical Parkinsonism."
-        ]
-      },
-      "non-preferred organism (title)": {
-        "count": 3,
-        "examples": [
-          "Propionic acid induces autism-like behaviour in zebrafish larvae via the GABAergic signaling pathway.",
-          "Integrative In Silico and In Vivo Investigation of p-Cresol-Associated Neurobehavioral Alterations and Serotonergic Signaling in Zebrafish.",
-          "Epilepsy-associated potassium channel KCNT1 is required for multiciliated cell specification in Xenopus."
-        ]
-      },
-      "clinical/neuroimaging only, no molecular question": {
-        "count": 14,
-        "examples": [
-          "Eyes-Closed Resting State EEG Reveals Clearer and More Stable Group Differences Between Autistic and Neurotypical Individuals.",
-          "Maternal diabetes is associated with reduced fetal corpus callosum morphometry on third-trimester MRI.",
-          "Prevalence and clinical correlates of intellectual disability in adults with epilepsy."
-        ]
-      },
-      "no specific neurodevelopmental disease/development mechanism": {
-        "count": 13,
-        "examples": [
-          "Context-dependent recruitment of mouse prefrontal ensembles exhibits distinct vulnerabilities to MeCP2 deficiency.",
-          "Organelle distribution and protein translation defects in radial glia cells with mutations in Eml1.",
-          "Sex-divergent neurovascular and cognitive effects of chronic cerebral hypoperfusion."
-        ]
-      },
       "excluded journal/domain": {
-        "count": 8,
+        "count": 9,
         "examples": [
+          "Disrupted gut IDO1-AhR signaling depletes Alistipes inops and drives neurobehavioral defects in Gtf2ird1 haploinsufficiency mice.",
           "Da Chuanxiong extract modulates the Lands cycle to elicit spatially specific phospholipid remodeling against cerebral ischemia.",
-          "Region-specific material properties of porcine brain tissue at high strain rates.",
-          "Prenatal maternal phosphatidylcholine and children's behavior and cognition through 4 years of age: a randomized clinical trial."
+          "Region-specific material properties of porcine brain tissue at high strain rates."
         ]
       },
       "no neural context": {
+        "count": 7,
+        "examples": [
+          "Silent signals: Autism, disability, and heat vulnerability in a warming world.",
+          "Perception of Observed Social Touch in Autistic Adults: Associations With Autistic Traits and Executive Function.",
+          "Effects of High-Intensity Interval Training and Vitamin D3 Supplementation on Cognitive, Motor, and Social Outcomes in a Valproic Acid-Induc"
+        ]
+      },
+      "topic not central": {
+        "count": 48,
+        "examples": [
+          "Juvenile AAV-Mediated MEF2C Gene Replacement Ameliorates Selected Phenotypes in Mef2c-Haploinsufficient Mice.",
+          "An atlas of expressed transcripts in the prenatal and postnatal human cortex.",
+          "Disease-causing mutations in Synaptotagmin can act via dominant-negative, gain-of-function or haploinsufficient mechanisms."
+        ]
+      },
+      "no specific neurodevelopmental disease/development mechanism": {
+        "count": 12,
+        "examples": [
+          "The BDNF mimetic LM22A-4 treatment after neonatal hypoxia-ischemia preserves white matter and improves motor coordination in male rats at pr",
+          "Chronic Manganese Exposure and a Genetic Dopamine Transporter Variant Alter Dopaminergic Phenotypes and Response to Amphetamine.",
+          "Fmr1 knockout and heterozygous rat cognitive and motor phenotypes from adolescence to middle-age."
+        ]
+      },
+      "clinical/neuroimaging only, no molecular question": {
+        "count": 15,
+        "examples": [
+          "Prescription Patterns of Leucovorin and Co-Occurring Conditions Among Autistic Children in 2015-2023: A Retrospective Study Using the Market",
+          "Reliability and Validity of the Korean Version of Visual Function Classification System for Children With Cerebral Palsy.",
+          "A global meta-analysis of autism prevalence and diagnostic delay in deaf and hard of hearing children across world regions."
+        ]
+      },
+      "non-preferred organism (title)": {
         "count": 4,
         "examples": [
-          "Atypical early-life ultrasonic vocalizations disrupt the pup-dam communication dyad in the BTBR model of autism spectrum disorder.",
-          "Conversational AI as Personalised Cognitive Support: Adults With Intellectual Disability's Experiences of Everyday Decision-Making.",
-          "Using Artificial Intelligence to Improve Question Asking in Autistic Adolescents and Adults."
+          "Fishing for Medicine: Report from the 6th Zebrafish for Personalized & Precision Medicine Conference.",
+          "Propionic acid induces autism-like behaviour in zebrafish larvae via the GABAergic signaling pathway.",
+          "Slit-Robo signaling controls axon guidance during mushroom body development in Drosophila melanogaster."
+        ]
+      },
+      "unrelated organ, no neural context": {
+        "count": 3,
+        "examples": [
+          "Altered terminal ileal Paneth cell antimicrobial peptides levels in children with autism and association with maladaptive behaviors.",
+          "Hidden Sequence-Level Batches and Analytical Multiverse Variability Jointly Govern Reproducibility in Public 16S rRNA Microbiome Studies: A ",
+          "Molecular and Phenotypic Deficits in Down Syndrome Enamel"
         ]
       },
       "notice/correction/retraction": {
@@ -1176,17 +1173,19 @@
       "cancer therapy": {
         "count": 1,
         "examples": [
-          "TRIM8 Mutations in FSGS-NEDS: A Systematic Review and Case Report."
-        ]
-      },
-      "unrelated organ, no neural context": {
-        "count": 1,
-        "examples": [
-          "Molecular and Phenotypic Deficits in Down Syndrome Enamel"
+          "Migratory intracranial lesions during the natural course of neuro-Behçet's disease: a case report and literature review"
         ]
       }
     },
     "organelle": {
+      "excluded journal/domain": {
+        "count": 12,
+        "examples": [
+          "Ultrasound-triggered platelet vehicles loading fluorescein for targeted sonodynamic therapy of glioblastoma.",
+          "Parishin B, a phenolic constituent of Gastrodia elata Blume, extends lifespan and improves stress resistance in Caenorhabditis elegans.",
+          "Gastrodia elata Blume-Acorus tatarinowii Schott herb pair alleviates seizures and hippocampal injury in TLE rats with alterations in mitopha"
+        ]
+      },
       "non-preferred organism (title)": {
         "count": 1,
         "examples": [
@@ -1194,26 +1193,11 @@
         ]
       },
       "topic not central": {
-        "count": 39,
+        "count": 44,
         "examples": [
-          "Chemical ligands targeting the SQSTM1/p62 ZZ domain activate NIPSNAP1/2- and PA2G4/EBP1-mediated mitophagy to alleviate mitochondrial neurop",
-          "High-throughput proteomics identifies conserved spatiotemporal responses of HEK293 cells to rAAV production.",
-          "Design, Synthesis, and Biological Evaluation of Drug-Like Ferroptosis Inhibitors with Amyloid-β Aggregation Inhibition as Multi-Target Direc"
-        ]
-      },
-      "pathogen/infection focus": {
-        "count": 2,
-        "examples": [
-          "E3 ubiquitin ligase RNF123 restricts Tembusu virus replication by targeting NS1 for selective autophagic degradation.",
-          "Spatial Transcriptomic Characterization of Immune-Stromal Organization Associated with APOE-TREM2-TYROBP Signaling in Six Human Renal Tuberc"
-        ]
-      },
-      "excluded journal/domain": {
-        "count": 12,
-        "examples": [
-          "Dual-Functionalized Naphthalimide-Based AIEgens for Tyrosinase Sensing: Diagnosis and Therapy of Melanoma.",
-          "Parishin B, a phenolic constituent of Gastrodia elata Blume, extends lifespan and improves stress resistance in Caenorhabditis elegans.",
-          "Gastrodia elata Blume-Acorus tatarinowii Schott herb pair alleviates seizures and hippocampal injury in TLE rats with alterations in mitopha"
+          "Preparations of recombinant follicle-stimulating hormone (FSH) alfa and delta induce different intracellular signals in vitro.",
+          "Clearance and burden weighting shape sphingolipid perturbation responses in a reduced batten disease model.",
+          "Chemical ligands targeting the SQSTM1/p62 ZZ domain activate NIPSNAP1/2- and PA2G4/EBP1-mediated mitophagy to alleviate mitochondrial neurop"
         ]
       },
       "cancer focus": {
@@ -1233,51 +1217,59 @@
         ]
       },
       "herbal/natural-product": {
-        "count": 5,
+        "count": 3,
         "examples": [
           "Targeting chaperone-mediated autophagy by nutritional interventions mitigates age-related cardiac fibrosis and diastolic dysfunction.",
           "GNPS Molecular-Networking-Guided Isolation of New Antiphotoaging Theasaponins from Camellia chekiangoleosa Flower.",
-          "Suanzaoren decoction and estazolam improve insomnia symptoms by altering insular subregional functional connectivity in chronic insomnia dis"
+          "Kaempferol modulates cell-type-specific extracellular protein responses to spaceflight, including reduced extracellular CTBS"
+        ]
+      },
+      "pathogen/infection focus": {
+        "count": 1,
+        "examples": [
+          "E3 ubiquitin ligase RNF123 restricts Tembusu virus replication by targeting NS1 for selective autophagic degradation."
         ]
       },
       "unrelated organ, no neural context": {
-        "count": 2,
+        "count": 3,
         "examples": [
-          "Developing High Content Imaging Functional Panels to Characterize Synovial Fibroblasts in Rheumatoid Arthritis.",
-          "Misfolding of cystathionine beta-synthase impairs mitochondrial homeostasis and cellular bioenergetics."
+          "Developing High-Content Imaging Functional Panels to Characterize Synovial Fibroblasts in Rheumatoid Arthritis.",
+          "Misfolding of cystathionine beta-synthase impairs mitochondrial homeostasis and cellular bioenergetics.",
+          "Selective protein persistence underlies short-term heritable memory of interferon-γ stimulation"
         ]
       },
       "unrelated organ (title)": {
-        "count": 2,
+        "count": 4,
         "examples": [
           "A live-cell autophagy reporter reveals reversible vacuolation in naked mole-rat skin fibroblasts under lysosomal stress.",
-          "Elucidating lysosomal dysfunction in cardiac fibrosis progression: Molecular understanding and pharmacological targeting strategies."
+          "Elucidating lysosomal dysfunction in cardiac fibrosis progression: Molecular understanding and pharmacological targeting strategies.",
+          "Lysosomal iron dyshomeostasis in pulmonary fibrosis: mechanisms and therapeutic implications."
         ]
       }
     },
     "trafficking": {
-      "topic not central": {
-        "count": 104,
+      "no neural/mammalian context": {
+        "count": 16,
         "examples": [
-          "VEGF-Induced Oxidation of SH3BP5 Promotes Ocular Neovascularization by Activating Rab11a to Sustain VEGFR2 Recycling.",
-          "Organelle distribution and protein translation defects in radial glia cells with mutations in Eml1.",
-          "Biallelic BORCS7 truncation in childhood neurodegeneration with impaired lysosome positioning."
-        ]
-      },
-      "non-preferred organism, no mammalian context": {
-        "count": 14,
-        "examples": [
-          "SH3KBP1/CIN85, a new actor of ER-phagy in muscle.",
-          "Eriocheir sinensis 14-3-3ζ regulates hemocyte phagocytosis, apoptosis and antimicrobial peptide expression during Spiroplasma eriocheiris in",
-          "Vps1 drives membrane constriction and fission necessary for endosomal protein sorting."
+          "High-Spatial and Colorimetric Imaging of Endosomal Growth and Escape Using Plasmonic Nanoprobes in a Single Cell.",
+          "RAB11-RAB30 partnership drives stress-induced endosomal remodeling via a phosphoinositide switch.",
+          "LLOMe Pulse/Chase Assay for Monitoring Damage-Induced ESCRT Recruitment to Leishmania donovani Parasitophorous Vacuoles in Macrophages."
         ]
       },
       "excluded journal/domain": {
         "count": 45,
         "examples": [
+          "Cell swelling and upright mounting-based imaging for high-resolution visualization of intracellular trafficking across the BBB using convent",
           "Shugan Tongbian Decoction ameliorates constipation and mental disorder by inhibiting UPRmt via Wnt/Retromer axis.",
-          "Perfluoroalkylated polymeric constructs bypass endosomal entrapment to stimulate transnuclear delivery in proliferating and non-proliferatin",
-          "ENDOSOMAL SORTING COMPLEX REQUIRED FOR TRANSPORT machineries play crucial roles in vacuolar trafficking and cytokinesis in the moss Physcomi"
+          "Perfluoroalkylated polymeric constructs bypass endosomal entrapment to stimulate transnuclear delivery in proliferating and non-proliferatin"
+        ]
+      },
+      "topic not central": {
+        "count": 105,
+        "examples": [
+          "VEGF-Induced Oxidation of SH3BP5 Promotes Ocular Neovascularization by Activating Rab11a to Sustain VEGFR2 Recycling.",
+          "Comparative analysis of acute antisense oligonucleotide neurotoxicity in human and mouse neuronal networks using multi-electrode arrays.",
+          "Selective expression and neurochemical characterization of Huntingtin-associated protein 1-expressing neurons in the adult mouse habenula."
         ]
       },
       "cancer focus": {
@@ -1288,16 +1280,16 @@
           "Integrated Multi-Omics Characterization of WASHC2C Reveals Cancer-Specific Molecular, Clinical, Immune, and Cellular Associations."
         ]
       },
-      "no neural/mammalian context": {
-        "count": 13,
+      "non-preferred organism, no mammalian context": {
+        "count": 17,
         "examples": [
-          "RAB11-RAB30 partnership drives stress-induced endosomal remodeling via a phosphoinositide switch.",
-          "Signal-Fusion Antibodies Convert c-Met Blockade into Lysosomal Degradation and Enable Degrader-Drug Conjugates for c-Met-Driven Cancers.",
-          "HRS dephosphorylation at membrane contact sites promotes sorting within multivesicular endosomes."
+          "SH3KBP1/CIN85, a new actor of ER-phagy in muscle.",
+          "Eriocheir sinensis 14-3-3ζ regulates hemocyte phagocytosis, apoptosis and antimicrobial peptide expression during Spiroplasma eriocheiris in",
+          "Vps1 drives membrane constriction and fission necessary for endosomal protein sorting."
         ]
       },
       "unrelated organ (title)": {
-        "count": 18,
+        "count": 19,
         "examples": [
           "Ellagic acid prevents calcium oxalate crystal-induced kidney injury by translationally suppressing HMGCS1 and restoring lipophagy.",
           "Hepatic retromer is essential for systemic cholesterol homeostasis by regulating lysosomal cholesterol handling.",
@@ -1305,7 +1297,7 @@
         ]
       },
       "pathogen/infection focus": {
-        "count": 4,
+        "count": 5,
         "examples": [
           "Infection of Enterovirus D68 clinical isolates in a neonatal mouse model: Viral kinetics, tissue tropism and histopathology.",
           "WASH orchestrates phagosomal maturation and bacterial killing in neutrophils through syntaxin 19-mediated lysosomal fusion.",
@@ -1320,7 +1312,7 @@
         ]
       },
       "non-preferred organism (title)": {
-        "count": 21,
+        "count": 22,
         "examples": [
           "Polytetrafluoroethylene utensils as a source of micro- and nanoplastics: Insights from a Drosophila model.",
           "VPS33A and VPS18 orchestrate porcine epidemic diarrhea virus replication by modulating autophagic flux.",
@@ -1328,7 +1320,7 @@
         ]
       },
       "unrelated organ, no neural context": {
-        "count": 9,
+        "count": 8,
         "examples": [
           "Noncanonical role of copper ATPase ATP7B in cadmium detoxification via lysosomal adaptation.",
           "WNT2B impairs endosomal trafficking via WASHC5 to inhibit autophagy: a novel non-secretory WNT pathway.",
@@ -1351,36 +1343,68 @@
       }
     },
     "cytoskeleton": {
-      "excluded journal/domain": {
-        "count": 11,
-        "examples": [
-          "Mass Measurements Reveal Electrostatic Modulation of Client Recruitment by Microtubule-Associated Protein Tau.",
-          "ZeXieYin formula attenuates trimethylamine N-oxide- induced atherosclerosis and cognitive impairment by regulating microglial-neuronal signa",
-          "Alpinia oxyphylla Miq. promotes angiogenesis and preserves neurons in subacute ischemic stroke in rats: possible involvement of the HIF-1α/N"
-        ]
-      },
-      "topic not central": {
-        "count": 39,
-        "examples": [
-          "Optical-Computational Synergy in Open-Top Backscattering Microscopy Enables Label-Free Imaging of Intercellular Networks and Organelle Dynam",
-          "What Posner operations can and cannot measure, with an assessment of the quantum-brain programmes.",
-          "Morphometric comparison of in vitro dendritic development in immature hippocampal neurons surviving carbon ion and x-ray irradiation."
-        ]
-      },
       "cancer focus": {
-        "count": 7,
+        "count": 8,
         "examples": [
-          "Comparative Analysis of Tumor Treatment Responses and Extracellular microRNAs in Spheroids, Xenografts and Patient Samples.",
-          "Lipophagy driven by the CLN5-BMP-MCOLN1 axis promotes cancer stem cell properties in breast cancer under obese conditions.",
+          "TRIM9 switches the morphological phenotype of melanoma cells.",
+          "GDF-15 mediates glioblastoma motility via AKT activation through GFRAL.",
           "Transcriptome-based macroautophagy and chaperone-mediated autophagy states reveal context-dependent vulnerabilities across human cancers."
         ]
       },
-      "non-preferred organism, no mammalian context": {
-        "count": 8,
+      "non-preferred organism (title)": {
+        "count": 7,
         "examples": [
-          "SH3KBP1/CIN85, a new actor of ER-phagy in muscle.",
-          "METTL3 and YTHDF1 cooperatively regulate SNAP29 expression to maintain osteogenic homeostasis.",
-          "Developmental elimination of electrical synapses by UNC-51/UNC-76-mediated vesicular transport."
+          "Neuron-intrinsic and glial pathways regulate sensory cilia regeneration in adult Caenorhabditis elegans.",
+          "Time-resolved transcriptomics reveals sex-specific programs of gametogenesis and post-spawning gonadal remodeling in the sea cucumber Aposti",
+          "F-actin facilitates vacuole spatial proximity to promote homotypic fusion during plant development."
+        ]
+      },
+      "topic not central": {
+        "count": 36,
+        "examples": [
+          "Morphometric comparison ofin vitrodendritic development in immature hippocampal neurons surviving carbon ion and x-ray irradiation.",
+          "Optical-Computational Synergy in Open-Top Backscattering Microscopy Enables Label-Free Imaging of Intercellular Networks and Organelle Dynam",
+          "Neuronal immune pathways selectively gate activity-dependent transcription during hippocampal memory formation."
+        ]
+      },
+      "excluded journal/domain": {
+        "count": 11,
+        "examples": [
+          "TurboID proximity labeling combined with structure prediction identifies C3H61/AtTZF5 as a tail-binding protein of Arabidopsis class VIII my",
+          "Both brefeldin A and latrunculin B treatment induces cytoplasmic aggregation of plasma membrane-associated proteins in epidermal cells, but ",
+          "Mass Measurements Reveal Electrostatic Modulation of Client Recruitment by Microtubule-Associated Protein Tau."
+        ]
+      },
+      "non-preferred organism, no mammalian context": {
+        "count": 10,
+        "examples": [
+          "Stepwise assembly of the outer dynein arm is spatially regulated by heavy-chain translation and PIH1D1.",
+          "Developmental elimination of electrical synapses by UNC-51/UNC-76-mediated vesicular transport.",
+          "Thyroid hormone promotes lipid droplet remodeling and lipophagy through KAT2B/PCAF-dependent histone acetylation in preimplantation embryos."
+        ]
+      },
+      "unrelated organ (title)": {
+        "count": 4,
+        "examples": [
+          "SQSTM1/p62 knockdown induces transcriptomic changes and hepatopancreatic structural alterations in Litopenaeus vannamei.",
+          "The first insight into the sperm ultrastructure of the beetle families Melandryidae, Pyrochroidae and Zopheridae (Polyphaga, Tenebrionoidea)",
+          "Self-assembly properties of NFL protein mutants associated with Charcot-Marie-Tooth neuropathy."
+        ]
+      },
+      "no neuronal/organelle context": {
+        "count": 4,
+        "examples": [
+          "MTCL1/2 orchestrates actin and MT dynamics in the Golgi region to regulate secretory trafficking.",
+          "Beyond the isolated nucleator: γ-TuRC templates, but the MTOC nucleates.",
+          "Targeting HDAC6 in inflammatory organ injury: endothelial barrier dysfunction, macrophage responses and organelle homeostasis."
+        ]
+      },
+      "cancer therapy": {
+        "count": 3,
+        "examples": [
+          "HTLV-1 Tax induces PINK1-PRKN/parkin-dependent mitophagy to mitigate activation of the CGAS-STING1 pathway.",
+          "Targeting integrin signaling in chronic pain: From extracellular matrix mechanotransduction to neuroimmune pharmacology.",
+          "Combined KRASG12D and ROCK Inhibition Triggers Cytoskeletal Remodeling, Mitochondrial Elongation and Oxidative Stress in Pancreatic Ductal A"
         ]
       },
       "pathogen/infection focus": {
@@ -1397,85 +1421,54 @@
           "Research Prospects and Therapeutic Implications of Autophagy in Glaucoma: A Bibliometric Analysis."
         ]
       },
-      "unrelated organ (title)": {
-        "count": 4,
-        "examples": [
-          "Self-assembly properties of NFL protein mutants associated with Charcot-Marie-Tooth neuropathy.",
-          "SQSTM1/p62 knockdown induces transcriptomic changes and hepatopancreatic structural alterations in Litopenaeus vannamei.",
-          "The first insight into the sperm ultrastructure of the beetle families Melandryidae, Pyrochroidae and Zopheridae (Polyphaga, Tenebrionoidea)"
-        ]
-      },
-      "non-preferred organism (title)": {
-        "count": 4,
-        "examples": [
-          "F-actin facilitates vacuole spatial proximity to promote homotypic fusion during plant development.",
-          "Time-resolved transcriptomics reveals sex-specific programs of gametogenesis and post-spawning gonadal remodeling in the sea cucumber Aposti",
-          "Defining the interplay and interaction of cytoskeleton-associated proteins uncovers a coordinated cytokinesis-regulatory protein network in "
-        ]
-      },
-      "no neuronal/organelle context": {
-        "count": 4,
-        "examples": [
-          "MTCL1/2 orchestrates actin and MT dynamics in the Golgi region to regulate secretory trafficking.",
-          "Beyond the isolated nucleator: γ-TuRC templates, but the MTOC nucleates.",
-          "Forces shaping mitochondria-cytoskeletal interactions at a glance."
-        ]
-      },
-      "cancer therapy": {
-        "count": 3,
-        "examples": [
-          "HTLV-1 Tax induces PINK1-PRKN/parkin-dependent mitophagy to mitigate activation of the CGAS-STING1 pathway.",
-          "Targeting integrin signaling in chronic pain: From extracellular matrix mechanotransduction to neuroimmune pharmacology.",
-          "Combined KRASG12D and ROCK Inhibition Triggers Cytoskeletal Remodeling, Mitochondrial Elongation and Oxidative Stress in Pancreatic Ductal A"
-        ]
-      },
       "unrelated organ, no neural context": {
-        "count": 6,
+        "count": 5,
         "examples": [
           "Matrix stiffness directs ER-mitochondria calcium coupling through αTAT1-dependent microtubule acetylation to regulate biomineralization.",
-          "ER-phagy safeguards antibody secretion and plasma cell survival.",
-          "Role of the primary cilium in muscle tissue."
+          "Role of the primary cilium in muscle tissue.",
+          "Myosin XVI is associated with peroxisomal proteins and influences intracellular peroxisome distribution"
         ]
       }
     },
     "ipsc": {
       "cancer focus": {
-        "count": 45,
+        "count": 40,
         "examples": [
-          "Microbial induction of MHC-II in colon cancer cells overcomes immunotherapy resistance and limits metastasis.",
-          "Pyrvinium Pamoate Suppresses ESCC by Targeting CPT2-Mediated Mitochondrial Metabolism and Blocking CAF-to-Tumor Mitochondrial Transfer.",
-          "NDRG1 Promotes Cetuximab Sensitivity in Colorectal Cancer by Enhancing Ferroptosis through Inhibition of USP8-Mediated GPX4 Deubiquitination"
+          "Adaptive kinase signaling enables escape from small molecule inhibition in glioblastoma.",
+          "ABHD17C regulates the efficacy of lenvatinib in suppressing hepatocellular carcinoma.",
+          "Monocytes acquire a tumor-associated IL1B program upon encountering patient-derived colon cancer organoids."
         ]
       },
       "cancer therapy": {
         "count": 3,
         "examples": [
-          "CYP2S1 Induction by cGAS-STING Signaling Suppresses Ferroptosis to Drive Cisplatin Resistance in Lung Adenocarcinoma.",
           "Fibroblast-associated TPM2 links cell-matrix remodeling to EMT-Notch signaling and gemcitabine resistance in intrahepatic cholangiocarcinoma",
+          "CYP2S1 Induction by cGAS-STING Signaling Suppresses Ferroptosis to Drive Cisplatin Resistance in Lung Adenocarcinoma.",
           "AI-Driven Rational Design of Nanotherapeutics for Pancreatic Ductal Adenocarcinoma."
         ]
       },
-      "topic not central": {
-        "count": 32,
+      "unrelated organ (title)": {
+        "count": 3,
         "examples": [
-          "Translation Limitations of Preclinical Models in Alzheimer's Disease: Mechanistic Gaps and Emerging Human-Relevant Platforms.",
-          "IDH3 regulates citrate homeostasis to control metabolic fitness and venetoclax resistance of AML stem cells.",
-          "The RNA-binding protein hnRNP R regulates stress granule organization and disassembly."
+          "Hepatic SEL1L-Dependent ER-Associated Degradation (ERAD) Protects Against Acetaminophen Hepatotoxicity by Restraining MAM-Mediated Mitochond",
+          "A natural molecular glue stabilizes GIPC1-TGFBR3 to suppress cardiac fibrosis.",
+          "Mechanosignaling mediated by Piezo1 in ulcerative colitis: Cell type-dependent bidirectional regulation."
         ]
       },
       "excluded journal/domain": {
-        "count": 16,
+        "count": 17,
         "examples": [
-          "Lactobacillus crispatus produces the bioactive metabolite phenyllactic acid, which suppresses the viability of cervical cancer cells.",
-          "Spinal cord mimetic Agrin-matrix remodeling enhances synaptogenesis and hypoxia resistance in iPSC-derived neural organoids.",
-          "UV-programmed gelatin methacryloyl hydrogel microenvironments reveal a bell-shaped vascularization window and enable compartmentalized neuro"
+          "Nanotechnology-Enabled Tumor Organoids: From Biological Resemblance to Clinically Informative Assays.",
+          "Extracellular-to-intracellular signaling by Peptostreptococcus anaerobius drives colorectal cancer stemness and chemoresistance.",
+          "Targeting Macrophage-Fibroblast Interactions through Phenotypic Reprogramming and Mechanoregulation Enables Rapid Scar-Minimized Wound Heali"
         ]
       },
-      "unrelated organ (title)": {
-        "count": 2,
+      "topic not central": {
+        "count": 25,
         "examples": [
-          "Dsg2 truncation causes a severe intestinal epithelial barrier breakdown and alters microbiome and immune response.",
-          "Mechanosignaling mediated by Piezo1 in ulcerative colitis: Cell type-dependent bidirectional regulation."
+          "Development of a Molecular Glue Target Discovery Platform (MGTDP): Gambogenic Acid as a Proof of Concept.",
+          "Rational engineering of a human ferritin-based Proprotein Convertase Subtilisin/Kexin type 9 antagonist: Decoupling colloidal stability, rec",
+          "Translation Limitations of Preclinical Models in Alzheimer's Disease: Mechanistic Gaps and Emerging Human-Relevant Platforms."
         ]
       },
       "herbal/natural-product": {
@@ -1487,60 +1480,43 @@
       }
     },
     "omics": {
-      "unrelated organ (title)": {
-        "count": 3,
-        "examples": [
-          "Loss of chaperone-mediated autophagy uncouples hepatic and systemic glucose metabolism in rainbow trout.",
-          "The cardiac SERCA pump improves peripheral glucose transport through a protein disulfide isomerase-dependent pathway during diabetes.",
-          "Gut Microbiota Dysbiosis and Altered Serum Metabolites Are Associated with Postpartum Depression:A Prospective Cohort Study of Pregnant Wome"
-        ]
-      },
       "topic not central": {
-        "count": 44,
+        "count": 36,
         "examples": [
-          "ACOT7 Deficiency in Oligodendrocytes Drives Sphingomyelin Reduction-Induced Myelin Defects and Catatonia-Like Behaviors in Aged Mice.",
-          "Targeting of CD44+ Necroptotic Microglia via a Pathology-Driven Extracellular Vesicle-Nanozyme Platform for Neuroinflammation Modulation Aft",
-          "Resolving Exome-Negative Myoclonus-Dystonia: A Non-Canonical SGCE Splicing and Multilocus Genetic Variation."
+          "High-Spatial and Colorimetric Imaging of Endosomal Growth and Escape Using Plasmonic Nanoprobes in a Single Cell.",
+          "Temporal Transcriptional Organization and Aqp4-Associated Anchoring-Gene Dynamics in Synchronized Primary Astrocytes.",
+          "The Transcriptional Response to Hypoxia Is Enhanced by Nuclear Actin Dynamics."
         ]
       },
       "excluded journal/domain": {
-        "count": 54,
+        "count": 67,
         "examples": [
-          "Keratin 7 protein presence in stool is associated with active pediatric-onset inflammatory bowel disease.",
-          "Deciphering the multi-omics mechanisms underlying the antidepressant effects of Armillaria gallica extract: based on the synergistic effects",
-          "Shared Urinary Metabolites after Olea europaea and Lippia citriodora Leaf Extract Intake: Untargeted LC-MS Metabolomics and In Vitro Neuropr"
+          "Gut-derived inflammation engages hippocampal adaptive blood-brain barrier response involving transthyretin.",
+          "Akkermansia muciniphila-associated 3-indoleacetic acid is implicated in fucoxanthin-mediated modulation of the gut-spinal neuroimmune axis a",
+          "Akkermansia muciniphila modulates age-associated T-cell homeostasis through taurine-associated metabolic and trafficking pathways."
         ]
       },
-      "non-preferred organism, no mammalian context": {
-        "count": 4,
+      "unrelated organ, no neural context": {
+        "count": 2,
         "examples": [
-          "Artificial light at night reshapes day-night transcriptomics in Dascyllus aruanus damselfish.",
-          "Exposure to polystyrene nanoplastics impairs neurodevelopment and induces anxiety-like behavior.",
-          "Ferro-Immuno-Structural Axis (FISA): Kidney specific microplastic toxicity via TLR18 centric immunosuppression and iron dyshomeostasis in ra"
-        ]
-      },
-      "pathogen/infection focus": {
-        "count": 5,
-        "examples": [
-          "Reprogramming of the Potassium Channel TWIK2's Subcellular Localization as a Pathogenic Mechanism in ACPA-Driven Rheumatoid Arthritis.",
-          "Proteomic insights into troponin elevation following COVID-19 infection.",
-          "The last gift cohort: advancing HIV reservoir research through single-cell and spatial approaches."
-        ]
-      },
-      "non-preferred organism (title)": {
-        "count": 7,
-        "examples": [
-          "The application and advantages of avian models in the field of neuroscience.",
-          "Development of a high-throughput proteome sample preparation workflow based on efficient protein extraction to empower rational design of ye",
-          "Time-resolved transcriptomics reveals sex-specific programs of gametogenesis and post-spawning gonadal remodeling in the sea cucumber Aposti"
+          "IGFBP7-targeting monoclonal antibodies attenuate the endothelial inflammatory niche in psoriasis-like inflammation.",
+          "Proteasomal and lysosomal protein signatures in surviving Meretrix meretrix after acute ammonia exposure."
         ]
       },
       "cancer focus": {
         "count": 11,
         "examples": [
-          "Preclinical models in myeloproliferative neoplasms: current state and future directions toward improved clinical translation.",
-          "Protocol for live-cell imaging and single-cell tracking to quantify glioblastoma cell motility during brain organoid invasion.",
+          "Glioblastoma immune landscape remodeling following treatment with CD70-targeted CAR-T cells.",
+          "Spatially resolved blood-brain barrier stability states across gliomas and brain metastases.",
           "Integrated DIA proteomics of tissue and exudate reveals screening markers for early detection of ulcerative colitis and colorectal cancer."
+        ]
+      },
+      "herbal/natural-product": {
+        "count": 4,
+        "examples": [
+          "Integrated gut microbiota and serum metabolomics Reveal effects of the Naokangyizhi formula on cognitive impairment in rats with vascular de",
+          "Comparative transcriptomic and metabolomic analysis of Liriomyza trifolii in response to two host plants, sponge gourd and kidney bean.",
+          "Celastrol partially restores Prodh expression in oxygen-glucose deprivation/reoxygenation-injured astrocytes: A candidate mechanism relevant"
         ]
       },
       "omics used, biology off-profile": {
@@ -1549,26 +1525,42 @@
           "Micro-flow LC- drift tube IMS-MS with high-resolution demultiplexing for enhanced lipidome coverage of volume-limited biological samples."
         ]
       },
-      "herbal/natural-product": {
-        "count": 4,
+      "non-preferred organism, no mammalian context": {
+        "count": 3,
         "examples": [
-          "Comparative transcriptomic and metabolomic analysis of Liriomyza trifolii in response to two host plants, sponge gourd and kidney bean.",
-          "Celastrol partially restores Prodh expression in oxygen-glucose deprivation/reoxygenation-injured astrocytes: A candidate mechanism relevant",
-          "Enterochromaffin cell-derived 5-HT contributes to dexamethasone protection against cisplatin-induced nausea-related responses."
+          "Ferro-Immuno-Structural Axis (FISA): Kidney specific microplastic toxicity via TLR18 centric immunosuppression and iron dyshomeostasis in ra",
+          "Transcriptomic reprogramming and tissue injury in the rainbow trout brain under sustained hypoxia.",
+          "Acute hemodynamic perturbations in vivo reveal heterogeneous temporal dynamics and plasticity of cerebrovascular endothelial molecular ident"
         ]
       },
-      "unrelated organ, no neural context": {
+      "non-preferred organism (title)": {
+        "count": 7,
+        "examples": [
+          "Development of a high-throughput proteome sample preparation workflow based on efficient protein extraction to empower rational design of ye",
+          "Time-resolved transcriptomics reveals sex-specific programs of gametogenesis and post-spawning gonadal remodeling in the sea cucumber Aposti",
+          "Gallic acid attenuates deoxyaconitine neurotoxicity via chemical interaction and metabolic regulation in Caenorhabditis elegans and rats."
+        ]
+      },
+      "unrelated organ (title)": {
         "count": 2,
         "examples": [
-          "Proteasomal and lysosomal protein signatures in surviving Meretrix meretrix after acute ammonia exposure.",
-          "Expanding the Genotype and Clinical Phenotypes of LYSET-Related Disease: A Case Report"
+          "Whole-transcriptome analysis reveals dynamic expression patterns and regulatory networks of coding and non-coding RNAs during hepatic differ",
+          "Gut Microbiota Dysbiosis and Altered Serum Metabolites Are Associated with Postpartum Depression:A Prospective Cohort Study of Pregnant Wome"
         ]
       },
       "cancer therapy": {
         "count": 2,
         "examples": [
           "Emerging mechanisms and targeted therapy of PANoptosis in neurological diseases.",
-          "Combined KRASG12D and ROCK Inhibition Triggers Cytoskeletal Remodeling, Mitochondrial Elongation and Oxidative Stress in Pancreatic Ductal A"
+          "Developmental heterogeneity and leptomeningeal niche interactions in medulloblastoma: Links to spatial organization and chemotherapy respons"
+        ]
+      },
+      "pathogen/infection focus": {
+        "count": 3,
+        "examples": [
+          "The last gift cohort: advancing HIV reservoir research through single-cell and spatial approaches.",
+          "Beyond the Bug: Reshaping the Immune Landscape - A New Era of Host-Directed Therapies for Tuberculosis.",
+          "Proteome-wide analysis reveals host responses to SpnA-mediated streptococcal pathogenesis"
         ]
       },
       "diagnostic/biomarker omics, off-profile biology": {
@@ -1580,100 +1572,92 @@
       }
     },
     "imaging": {
-      "topic not central": {
-        "count": 120,
+      "imaging used, biology off-profile": {
+        "count": 11,
         "examples": [
-          "Mitochondrial ROS and delayed autophagosome formation limit optineurin-mediated mitophagy in neurons.",
-          "Quantitative biophysical analysis of human septin hexamer and octamer self-assembly on model membranes.",
-          "Anatomical study and clinical application of the pedicled distal palm mini-kiss flap."
+          "Molecular basis of human UGCG-mediated glucosylceramide synthesis revealed by protein design and cryo-EM.",
+          "Modular Engineering of Protein Nanoparticles for Programmable Receptor Targeting and Cargo Loading.",
+          "Labeling DNA damage in live cells using the PARPi-FL fluorescent dye."
         ]
       },
       "unrelated organ (title)": {
-        "count": 13,
+        "count": 14,
         "examples": [
+          "Bone marrow aspirate concentrate and stromal vascular fraction display distinct profiles and differentially modulate osteoarthritic synovial",
           "Combination of topical Losartan and Trehalose enhances corneal wound healing.",
-          "S100A8/A9 promotes hepatic sinusoidal obstruction syndrome by inducing TLR4/NF-κB/NLRP3-mediated pyroptosis in liver sinusoidal endothelial ",
-          "Atomic Force Microscopy Assessment of Accelerated Rose Bengal Cross-Linking in Human Corneas: An ex vivo Pilot Study."
+          "Effect of citric acid aging on TiO2-modified conventional and 3D-printed denture base resins."
+        ]
+      },
+      "topic not central": {
+        "count": 121,
+        "examples": [
+          "Mycotic keratitis: Microbiological and clinico-epidemiological analysis of six years at a tertiary eye care center.",
+          "Toward Nanoscale Organization of Single-Molecule Magnets Using G-Quadruplex-Functionalized DNA Origami.",
+          "Fluorescence-Based Mapping of Site-Specific Changes in Structure and Dynamics during the Native-To-Amyloid Transition of Proteins."
+        ]
+      },
+      "excluded journal/domain": {
+        "count": 51,
+        "examples": [
+          "Visualizing Internal Structures of Mitotic Chromosomes Using Three-Dimensional Atomic Force Microscopy.",
+          "Osmium tetroxide fixation facilitates analysis of the phase-separation nature of bacterial cells.",
+          "Atomic-Resolution STEM-EELS Mapping toward the Multi-keV Regime: Experiment Design, Acquisition, Analysis, and Validation."
+        ]
+      },
+      "no biological/cellular context": {
+        "count": 20,
+        "examples": [
+          "Reconfigurable Ferroelasticity in GdTe3: Programmable Domain Writing via Transient CDW Suppression.",
+          "smICA: open-source software for quantitative, lifetime-resolved mapping of absolute fluorophore concentrations in living cells.",
+          "Spectroscopic investigation and multifunctional applications of rare-earth-doped MOF: Optical thermometry, molecular detection, and anti-cou"
+        ]
+      },
+      "unrelated organ, no neural context": {
+        "count": 11,
+        "examples": [
+          "Ultrasound-Guided Continuous Left Stellate Ganglion Block as a Bridging Strategy for Refractory Electrical Storm.",
+          "Butyrate exerts short-term inhibitory effects on FcεRI signaling system in mast cells.",
+          "Development and optimisation of gedunin-loaded TPGS-soluplus mixed polymeric micelles for oral anticancer delivery: a 3² Full factorial desi"
+        ]
+      },
+      "cancer focus": {
+        "count": 19,
+        "examples": [
+          "MIF promotes uveal melanoma progression by regulating CDK5RAP2 centrosomal localization via RACK1.",
+          "ATG5-mediated autophagy in cancer-associated fibroblasts drives lung adenocarcinoma metastasis via the HMGB1/RAGE axis.",
+          "GOLPH3 inhibits ferroptosis in cultured hepatocellular carcinoma cell lines."
+        ]
+      },
+      "non-preferred organism (title)": {
+        "count": 12,
+        "examples": [
+          "Polystyrene Microplastics Aggravate Transmissible Gastroenteritis Virus-Associated Porcine Intestinal Epithelial Injury With Mitochondrial, ",
+          "Protein disulphide isomerase protects against ALS/FTD phenotypes associated with cyclin F in zebrafish and cellular models.",
+          "Induction of megakaryocyte-like cells from canine adipose-derived mesenchymal stromal cells."
+        ]
+      },
+      "pathogen/infection focus": {
+        "count": 8,
+        "examples": [
+          "HIV-1 gp120-induced lysosomal stress responses are controlled by TRPML1 redox sensors.",
+          "Label-Free Impedance Microsensor Based on PEDOT: PSS for Real-Time Quantification of Early-Stage Bacterial Adsorption.",
+          "Nanometer-resolution imaging of living bacteria across species and cellular orientations."
         ]
       },
       "herbal/natural-product": {
         "count": 6,
         "examples": [
-          "Therapeutic Effects and Proteomic Characterization of Modified Yangjing Zhongyu Decoction in Diminished Ovarian Reserve.",
-          "Cell-free extracellular polymeric substances from Stenotrophomonas bentonitica BII-R7 as a platform for metal immobilization and selenium na",
-          "Green synthesis of copper oxide nanoparticles using Hibiscus rosa-sinensis flower powder extract: structural characterization and antioxidan"
-        ]
-      },
-      "cancer focus": {
-        "count": 17,
-        "examples": [
-          "[Bupleuri Radix ameliorates CD8+ T-cell immunological synapse morphology and the expression of related effector molecules in a mouse model o",
-          "Development of a europium-thiosemicarbazide-based nano-optical biosensor for early detection of HE4 in ovarian cancer.",
-          "Protocol for live-cell imaging and single-cell tracking to quantify glioblastoma cell motility during brain organoid invasion."
-        ]
-      },
-      "excluded journal/domain": {
-        "count": 54,
-        "examples": [
-          "Mass Measurements Reveal Electrostatic Modulation of Client Recruitment by Microtubule-Associated Protein Tau.",
-          "In vitro antimicrobial activity of pomegranate peel combined with cefotaxime against CTX-M-producing multidrug-resistant Escherichia coli an",
-          "Graphene Bio-Coating of Additively Manufactured Titanium for Dental Applications."
-        ]
-      },
-      "non-preferred organism, no mammalian context": {
-        "count": 16,
-        "examples": [
-          "Microfluidic-assisted assembly of HACC/dsRNA nanocarriers enhances RNA interference efficacy against Spodoptera exigua.",
-          "Volumetric flow imaging microscopy to enhance particle characterization.",
-          "A highly selective mitochondrial-targeting NIR fluorescent probe for H2S: applications in food analysis and live cell imaging."
-        ]
-      },
-      "unrelated organ, no neural context": {
-        "count": 13,
-        "examples": [
-          "Diagnostic validation of Seegene Allplex GI-Helminth Assay (I) for soil-transmitted helminth detection.",
-          "Copper-dependent DLAT aggregation and mitochondrial membrane potential collapse underlie elesclomol-copper cytotoxicity in mouse TM4 Sertoli",
-          "Solvent Engineering and MOF Nanoconfinement for Amplified Ratiometric Fluorescence Sensing of Fe3."
-        ]
-      },
-      "non-preferred organism (title)": {
-        "count": 17,
-        "examples": [
-          "The P-body protein Lsm1 remodels endoplasmic reticulum-plasma membrane contacts and lipid homeostasis in Candida albicans.",
-          "RNA Imaging and Spatial Distribution Analysis by Expansion Microscopy Using an All-in-One Switchable FISH Platform.",
-          "Induction of megakaryocyte-like cells from canine adipose-derived mesenchymal stromal cells."
-        ]
-      },
-      "no biological/cellular context": {
-        "count": 18,
-        "examples": [
-          "Estimating Aspect Ratio Distributions of Cellulose Nanofibers from Sedimentation Profiles Using a Machine-Learning Guided Approach.",
-          "A Nanobody and Terbium-to-Quantum Dot Förster Resonance Energy Transfer Immunoassay for the Rapid and Sensitive Detection of Soluble Thrombo",
-          "Waveguide-based darkfield (WDF) microscopy for wafer edge metrology and inspection."
-        ]
-      },
-      "imaging used, biology off-profile": {
-        "count": 7,
-        "examples": [
-          "Human hyper-dry amniotic membrane prevents tendon adhesions and improves anisotropic microstructure of repaired tendons.",
-          "Point-of-care detection of C-peptide in diabetes management: a novel electrochemical immunosensor based on magnetic iron-oxide nanoflowers.",
-          "Decision-making logic for samples of clinically significant EDTA-dependent pseudothrombocytopenia with machine learning."
+          "Ferroptosis inhibition and mitochondrial rescue: a novel mechanism of emodin in rheumatoid arthritis.",
+          "Green synthesis of copper oxide nanoparticles using Hibiscus rosa-sinensis flower powder extract: structural characterization and antioxidan",
+          "Simultaneous detection of neohesperidin dihydrochalcone and sucralose using nitro-functionalized bimetallic MIL-53(Cu-Al) composites."
         ]
       },
       "non-optical/materials microscopy": {
-        "count": 5,
+        "count": 4,
         "examples": [
           "A functional-group Raman spectroscopic method for label-free monitoring of Bacillus subtilis spore germination.",
           "Long-term physicochemical and spectroscopic validation of a microfabricated Raman chip for biological reference samples.",
           "Recent advances in quantitative atomic force microscopy for the study of DNA structure and interactions."
-        ]
-      },
-      "pathogen/infection focus": {
-        "count": 5,
-        "examples": [
-          "Label-Free Impedance Microsensor Based on PEDOT: PSS for Real-Time Quantification of Early-Stage Bacterial Adsorption.",
-          "Nanometer-resolution imaging of living bacteria across species and cellular orientations.",
-          "Live imaging and interactome analysis of Zika and chikungunya viral RNAs via dual-action aptamer tag."
         ]
       },
       "cancer therapy": {
@@ -1681,6 +1665,14 @@
         "examples": [
           "Mitochondrial inner membrane partners of Aurora kinase A/AURKA and PHB2 shape organelle metabolic heterogeneity.",
           "Low-dose radiation reprograms mitochondrial metabolism to enhance CD8⁺ T-cell and CAR-T antitumor function."
+        ]
+      },
+      "non-preferred organism, no mammalian context": {
+        "count": 12,
+        "examples": [
+          "A highly selective mitochondrial-targeting NIR fluorescent probe for H2S: applications in food analysis and live cell imaging.",
+          "Brain-wide activity imaging with electron microscopy reveals a distributed brain network for processing threatening somatosensory stimuli.",
+          "Specific Regulation of Transsynaptic Nanoalignment and Postsynaptic Assembly by a Novel NCAM Family Synaptic Adhesion Molecule."
         ]
       },
       "notice/correction/retraction": {
@@ -1698,115 +1690,107 @@
       }
     },
     "analysis-tools": {
-      "topic not central": {
-        "count": 145,
-        "examples": [
-          "qPCR Guru, a free browser-based platform, strengthens automated microRNA analyses using full-curve Cq estimation.",
-          "AlloyAgent: An Auditable Agent for Composition Design and Atomistic Simulations of Alloys.",
-          "Study of How Adiposity in Pregnancy has an Effect on outcomeS (SHAPES): cohort profile."
-        ]
-      },
       "excluded journal/domain": {
-        "count": 36,
+        "count": 39,
         "examples": [
-          "Ink-State Coordination Regulates Film Formation for High-Efficiency Inverted Perovskite Solar Cells.",
-          "Topology-aware Fiber Extraction workflow for 3D reconstruction of dense and heterogeneous biological fiber networks from microscopy images.",
-          "Markov Transition Matrix for Time-Resolved In situ TEM Series Analysis: Tracking Atomic-Level Reconfigurations."
+          "Investigating Social and Spatial Behavior Using Miniaturized Animal-Borne Proximity Loggers.",
+          "Microbiota-Bile acid decoupling contributes to altered postnatal growth and metabolism in sFGR: a twin-paired dynamic study with FMT validat",
+          "Assessing the proinflammatory potential of sterile fecal microbiome filtrate from ulcerative colitis patients using an intestine-on-chip pla"
         ]
       },
-      "no software/tool signal": {
-        "count": 7,
+      "topic not central": {
+        "count": 141,
         "examples": [
-          "Quantitative Monitoring of Aripiprazole Polymorph Crystallization Using U-Net-Based Segmentation of Polarized-Light Microscopy Images.",
-          "Raman optical tweezers based single cell analysis reveals postbiotics induced subtle biochemical alterations in methicillin-resistant Staphy",
-          "LD2AL: A deep active learning framework with learnable diffusion representations for medical hyperspectral image segmentation."
+          "HCS DataExploreR-a graphical user interface for high content and microplate data analysis and visualization.",
+          "qPCR Guru, a free browser-based platform, strengthens automated microRNA analyses using full-curve Cq estimation.",
+          "Configuration-Engineered Multisite Coordination and Facet-Dependent Defect Passivation for Efficient Perovskite Solar Cells."
         ]
       },
-      "tool not for cell/molecular data": {
-        "count": 20,
+      "unrelated organ, no neural context": {
+        "count": 31,
         "examples": [
-          "Computer-assisted image processing may optimize the results of HET-CAM assay and enhance its reliability for eye irritation classification.",
-          "Deformable registration of MRA and 4D Flow images to facilitate the estimation of flow properties within large blood vessels.",
-          "Beyond Boxes: Toward SHOI with Interactive Graph Reasoning and Agent-Based Query Learning."
+          "Beyond Excursion: Automated Multidimensional Assessment of Diaphragm Mechanics with 3D MRI.",
+          "Predicting Oxygenation Category Transitions From Sequences of Chest X-Rays in Mechanically Ventilated Patients: Radiomics Feature Analysis W",
+          "Pre-clinical evaluation of tracker-independent sub-millimetric application accuracy in navigated cranial surgery."
         ]
       },
       "cancer focus": {
-        "count": 23,
+        "count": 19,
         "examples": [
-          "A multicenter deep learning framework integrating automated CT segmentation to predict prognosis and radiotherapy benefit in advanced esopha",
-          "Predicting liver function decline after drug-eluting bead transarterial chemoembolization in patients with hepatocellular carcinoma using pr",
-          "An AI-integrated SERS system for intraoperative IDH1 genotyping and spatially resolved malignancy mapping in glioma."
-        ]
-      },
-      "unrelated organ (title)": {
-        "count": 21,
-        "examples": [
-          "Self-tracking gut health: an exploratory evaluation of a mobile health app to help people with inflammatory bowel disease collect disease di",
-          "U-Net for segmentation of liver sinusoidal endothelial cells in 2D scanning electron microscopy images.",
-          "ER-localized and viscosity-responsive fluorescent probe for imaging osteosarcoma microenvironment."
-        ]
-      },
-      "non-preferred organism (title)": {
-        "count": 7,
-        "examples": [
-          "Association between leaf senescence dynamics and age-related yield decline in the perennial grain crop intermediate wheatgrass.",
-          "Optimized 3D-DCNN and multi-vegetation index-based hyperspectral satellite image segmentation and crop identification.",
-          "Image-Based Assessment of Arbuscular Mycorrhizal Fungal (AMF) Colonization in Rice Roots Grown Under Continuous Flooding Using Compound Ligh"
+          "Spatial transcriptomics unveils immune cellular ecosystems associated with patient survival in diffuse large B-cell lymphoma.",
+          "Capacity to care: Provider agency and socio-structural constraints in breast cancer care across public secondary and tertiary hospitals in S",
+          "Near-infrared (>750 nm) mitochondrial-targeting viscosity-responsive fluorescent probe for lymphoma imaging."
         ]
       },
       "cancer therapy": {
-        "count": 5,
+        "count": 4,
         "examples": [
-          "Improved SK-Unet Network for Automatic Liver Vessel Segmentation in 3-D Ultrasound Volume Data.",
+          "PD-1 genetic fate mapping uncovers immune cell diversity mediating the efficacy of combined PD-1 blockade and chemotherapy.",
           "Machine learning and single-cell approaches identify an NAD metabolism-related signature for predicting immunotherapy outcomes.",
           "The impact of heterozygous BRCA1 mutations on ovarian angiogenesis."
         ]
       },
-      "ethics/bibliometric/policy": {
-        "count": 2,
+      "unrelated organ (title)": {
+        "count": 23,
         "examples": [
-          "A Patient's Perspective on Self-Directed Investigation and Management of Long COVID.",
-          "Watershed Morphometry Controls on Hydro-Geomorphic Responses and Flood Mitigation in Data-Scarce Regions: A Systematic Review and Bibliometr"
+          "Four-chamber functional and strain alterations in hypertrophic cardiomyopathy assessed by cardiac magnetic resonance feature tracking: diffe",
+          "AMI-Net: Acute myocardial infarction segmentation network for multi-sequence, multi-protocol, multi-center cardiac magnetic resonance.",
+          "Deep Learning Model for Automated Xsight Lung Tracking-view Solution Based on CyberKnife Lung Tracking With Digitally Reconstructed Radiogra"
         ]
       },
-      "unrelated organ, no neural context": {
-        "count": 26,
+      "tool not for cell/molecular data": {
+        "count": 16,
         "examples": [
-          "Donor-derived Cell-free DNA as a Biomarker of Graft Injury in Solid Organ Transplantation.",
-          "Feasibility and Prognostic Value of Strain Analysis During Coronary Artery Disease-Oriented Stress Echocardiography: A Systematic Review.",
-          "Pre-clinical evaluation of tracker-independent sub-millimetric application accuracy in navigated cranial surgery."
+          "Frequency-guided Iterative Bi-directional Exchange Network for Cross-Domain Few-Shot Segmentation.",
+          "Low-cost workflow for morphological and petrophysical characterization of unconsolidated porous media using open-source software and laborat",
+          "Benchmarking federated ischemic stroke segmentation across multi-institutional data heterogeneity."
         ]
       },
       "pathogen/infection focus": {
-        "count": 5,
+        "count": 8,
         "examples": [
+          "Quantification of bacterial colony growth dynamics on agar using time-lapse flatbed scanning and Fiji/TrackMate image analysis.",
           "End-to-end multi-task deep learning framework for simultaneous pulmonary tuberculosis detection, radiographic severity staging, and automate",
-          "Deep-learning single-cell profiling uncovers interbacterial and drug-driven reshaping of pathogen virulence.",
-          "Deep learning-based spatial immunoprofiling of multiplex immunofluorescence images distinguishes tuberculosis disease states in diversity ou"
+          "Advanced characterization of thrombi from stroke patients reveals impact of acute viral infection on clot composition."
+        ]
+      },
+      "clinical/non-biological tool": {
+        "count": 12,
+        "examples": [
+          "Can Semi-Automated Computed Tomography Segmentation Reliably Detect Static and Dynamic Ankle Syndesmotic Instability?",
+          "Enhancing subcortical and hippocampal subfield segmentation with a 3D hybrid CNN-Mamba architecture.",
+          "Synchrotron microtomography as a tool to revitalize anatomical studies of adult female Aedes aegypti."
         ]
       },
       "herbal/natural-product": {
-        "count": 4,
+        "count": 2,
         "examples": [
           "Enzymatic inhibition analysis in colored plant extracts: understanding the balance between analytical signal and matrix background using RGB",
-          "Integrating network pharmacology, single-cell transcriptomics, and in silico knockout to explore the potential mechanism of taohong siwu dec",
           "Date palm seed nanoparticles induce multiorgan histomorphological remodeling and immune-associated cellular responses in Nile Tilapia (Oreoc"
         ]
       },
       "non-preferred organism, no mammalian context": {
-        "count": 8,
+        "count": 12,
         "examples": [
           "A unified signal-integrating probe for multiplex reactive sulfur species sensing enables imaging and discrimination of aquacultural pathogen",
           "Volumetric flow imaging microscopy to enhance particle characterization.",
           "Three new species in the Skeletocutis lilacina complex revealed by integrative taxonomy incorporating quantitative pore morphometry."
         ]
       },
-      "clinical/non-biological tool": {
-        "count": 13,
+      "no software/tool signal": {
+        "count": 6,
         "examples": [
-          "Enhancing subcortical and hippocampal subfield segmentation with a 3D hybrid CNN-Mamba architecture.",
-          "Synchrotron microtomography as a tool to revitalize anatomical studies of adult female Aedes aegypti.",
-          "The autoPET3 challenge: Automated lesion segmentation in whole-body PET/CT - Multitracer multicenter generalization."
+          "Raman optical tweezers based single cell analysis reveals postbiotics induced subtle biochemical alterations in methicillin-resistant Staphy",
+          "LD2AL: A deep active learning framework with learnable diffusion representations for medical hyperspectral image segmentation.",
+          "AdaptFM: an interactive framework for empirical evaluation and fine-tuning of foundation and deep learning models for 3D biological image se"
+        ]
+      },
+      "non-preferred organism (title)": {
+        "count": 7,
+        "examples": [
+          "Optimized 3D-DCNN and multi-vegetation index-based hyperspectral satellite image segmentation and crop identification.",
+          "Image-Based Assessment of Arbuscular Mycorrhizal Fungal (AMF) Colonization in Rice Roots Grown Under Continuous Flooding Using Compound Ligh",
+          "Multiscale learning and topological analysis across complex postures enable robust nematode size quantification in pharmacological assays."
         ]
       },
       "notice/correction/retraction": {
@@ -1819,75 +1803,59 @@
     },
     "signaling": {
       "unrelated organ, no neural context": {
-        "count": 8,
+        "count": 10,
         "examples": [
-          "Domain-Specific Sclerostin Control Delineates Treg-Dependent Atheroprotection.",
-          "Novel erianin-urea derivatives: Design, synthesis, antiproliferative activity and associated microtubule disruption in SGC-7901 cells.",
+          "N-Methylation of Peptides Enhances siRNA Delivery Efficiency of Lipopeptide-Based Lipid Nanoparticles.",
+          "SLC29A3/ENT3 Regulated Autophagy Counteracts NRTI Toxicity.",
           "YTHDC2-mediated m6A modification regulates HT-2 toxin-induced chondrocytes injury."
         ]
       },
       "unrelated organ (title)": {
-        "count": 12,
+        "count": 10,
         "examples": [
-          "Chalcone Analogue 14c Attenuates Skin Fibrosis by Modulating the PPAR-γ/AKT Axis.",
-          "Proteomic analysis of small extracellular vesicles secreted by neurofibromatosis type 1 patients-derived skin fibroblasts.",
-          "S100A2 silencing ameliorates fibroblast activation in pulmonary fibrosis via the PI3K/AKT pathway."
-        ]
-      },
-      "cancer focus": {
-        "count": 29,
-        "examples": [
-          "Pyrvinium Pamoate Suppresses ESCC by Targeting CPT2-Mediated Mitochondrial Metabolism and Blocking CAF-to-Tumor Mitochondrial Transfer.",
-          "Comparative Analysis of Tumor Treatment Responses and Extracellular microRNAs in Spheroids, Xenografts and Patient Samples.",
-          "Hyperactive Rac enhances both CAR-macrophage and antibody-dependent cellular phagocytosis of glioblastoma."
+          "Lengxi Pill is associated with enhanced cartilage autophagy in osteoarthritis through modulation of the PI3K-AKT-mTOR pathway.",
+          "Macrophage-Derived AIF1 Drives Endometriosis Progression by Suppressing Autophagy via AKT/mTOR Activation.",
+          "Circadian communication between the liver and heart following the imposed feeding rhythm in male mice."
         ]
       },
       "herbal/natural-product": {
-        "count": 6,
+        "count": 7,
         "examples": [
-          "Achieving Visual Differentiation of Medicinal Plant Varieties, Origins, and Tissue Localization Using DESI-MRM-MS/MS Combining In Situ Acidi",
-          "Quercetin and Kaempferol from Yi-Huo-Hua-Xian formula suppress fibrotic phenotypes in experimental models and exhibit AKT1 binding affinity.",
-          "Uncovering the mechanism of gastrodin in treating Alzheimer's disease through bioinformatics, machine learning, and virtual gene knockout te"
-        ]
-      },
-      "topic not central": {
-        "count": 27,
-        "examples": [
-          "Endothelial CRBN Deficiency Aggravates Cerebral Edema after Traumatic Brain Injury through PDK1-Driven Epigenetic Reprogramming.",
-          "Design, Synthesis and Discovery of Eudistomin Y Derivatives as Antiproliferation Agents by Directly Targeting the Autophagy-Related Protein ",
-          "Chemical ligands targeting the SQSTM1/p62 ZZ domain activate NIPSNAP1/2- and PA2G4/EBP1-mediated mitophagy to alleviate mitochondrial neurop"
-        ]
-      },
-      "excluded journal/domain": {
-        "count": 45,
-        "examples": [
-          "Trophoblast specific Deptor knockdown enhances placental folate transport in mice.",
-          "Loosely Packed Molecular Rotor toward Optimized NIR-II Metal Nanotheranostics for Full-Course Glioblastoma Management.",
-          "6PPD-Q Induces Astrocytic Pyroptosis and Neurobehavioral Deficits Involving the mtROS-ZDHHC17-NLRP3 Palmitoylation Axis."
-        ]
-      },
-      "cancer therapy": {
-        "count": 4,
-        "examples": [
-          "Anticancer effects of imidazole-functionalized pillar[5]arene derivatives in colorectal adenocarcinoma: apoptosis induction and modulation o",
-          "Design, synthesis and biological evaluation of novel 7-arylaminoquinazolines as potential autophagy inducers.",
-          "CDK4/6 inhibition suppresses mTOR activity and growth in lymphangioleiomyomatosis (LAM)."
-        ]
-      },
-      "non-preferred organism, no mammalian context": {
-        "count": 4,
-        "examples": [
-          "Novel_circ_002691 regulates food wanting through the miR-375-3p/Ddc axis in Apis mellifera.",
-          "SH3KBP1/CIN85, a new actor of ER-phagy in muscle.",
-          "A time-resolved single-nucleus analysis of the whole-organism transcriptional response to a high-lipid meal"
+          "Isorhamnetin Alleviates Metabolic Dysfunction-Associated Steatotic Liver Disease by Modulating the AMPK/mTOR Signaling Pathway and Beclin1-M",
+          "Calcitonin gene-related peptide and grape seed extract differentially regulate levels of pro-inflammatory and GABAergic proteins in trigemin",
+          "The Fuzi Lizhong Decoction ameliorates cerebral infarction-induced intestinal barrier injury via activation of the cAMP/PKA signaling pathwa"
         ]
       },
       "signaling target only incidental": {
         "count": 14,
         "examples": [
-          "VEGF-Induced Oxidation of SH3BP5 Promotes Ocular Neovascularization by Activating Rab11a to Sustain VEGFR2 Recycling.",
-          "SPARCS enables scalable recovery of complex image-based phenotypes for genetic screening.",
-          "CCL2 contributes to impaired hippocampal dendritic development and learning and memory deficits following neonatal hypoxia."
+          "Diminazene Aceturate Alleviates Hypertension-Induced Cognitive Impairment via Nuclear Factor Erythroid 2-Related Factor 2-Mediated Suppressi",
+          "Temporal coding expands the bandwidth of GPCR-mediated neuromodulation.",
+          "Localized REST-Targeted RNA Interference Promotes Spinal Cord Repair through Regenerative Signaling and Immune Microenvironment Modulation."
+        ]
+      },
+      "topic not central": {
+        "count": 22,
+        "examples": [
+          "The mono-His form of human neuroglobin binds to Gαz and acts as a guanine nucleotide dissociation inhibitor for Gαz.",
+          "Molecular Mechanisms of Secondary Brain Injury after Traumatic Brain Injury: From Neurovascular Dysfunction to Regulated Cell Death and Ther",
+          "Microglial inflammatory and transcriptional responses to phagocytic substrates are shaped by cargo identity."
+        ]
+      },
+      "excluded journal/domain": {
+        "count": 48,
+        "examples": [
+          "Akkermansia muciniphila protects diabetes-associated cognitive decline by enhancing leucine catabolism and suppressing neuronal excessive mi",
+          "Fungal extracellular vesicles reshape Lactobacillus rhamnosus vesicles to enhance lysosomal homeostasis and resolve intestinal inflammation.",
+          "An injectable hydrogel for localized sustained release of artesunate in postoperative fibrosis prevention after glaucoma filtration surgery."
+        ]
+      },
+      "cancer focus": {
+        "count": 33,
+        "examples": [
+          "ADAR1-circRAB5A-BIP axis governs radiotherapy resistance in colorectal cancer through coordinating protective autophagy and apoptosis.",
+          "PARP7 inhibition and a STING agonist potentiate radiation-induced immunogenicity in glioblastoma.",
+          "Exploring the molecular mechanisms underlying the inflammation-cancer transformation in Hashimoto thyroiditis using single-cell transcriptom"
         ]
       },
       "non-preferred organism (title)": {
@@ -1897,43 +1865,78 @@
           "Concentration-dependent effects of rapamycin supplementation during in vitro maturation of bovine oocytes on oocyte competence and subsequen"
         ]
       },
+      "cancer therapy": {
+        "count": 3,
+        "examples": [
+          "Design, synthesis and biological evaluation of novel 7-arylaminoquinazolines as potential autophagy inducers.",
+          "CDK4/6 inhibition suppresses mTOR activity and growth in lymphangioleiomyomatosis (LAM).",
+          "Endothelial TRPV4 couples mechanotransduction and autophagy to restrain pathological angiogenesis"
+        ]
+      },
       "notice/correction/retraction": {
         "count": 1,
         "examples": [
           "[Corrigendum] PRIMA‑1met induces autophagy in colorectal cancer cells through upregulation of the mTOR/AMPK‑ULK1‑Vps34 signaling cascade."
         ]
+      },
+      "non-preferred organism, no mammalian context": {
+        "count": 1,
+        "examples": [
+          "Amoebozoan dormancy and its trajectory to multicellularity and cell diversification."
+        ]
       }
     },
     "neurodegeneration": {
       "topic not central": {
-        "count": 21,
+        "count": 25,
         "examples": [
-          "Lipid Changes due to Low O-GlcNAc and the Downstream Consequences.",
-          "Aging off the grid: selective age-dependent neuronal vulnerability in the entorhinal cortex.",
-          "Antisense oligonucleotide delivery to the brain using low intensity pulsed ultrasound-mediated blood-brain barrier opening: a preclinical st"
+          "Molecular basis of human UGCG-mediated glucosylceramide synthesis revealed by protein design and cryo-EM.",
+          "Vascular-perfusable human 3D brain-on-chip.",
+          "ABCA7 deficiency compromises astrocytic lipid homeostasis and impairs neuronal support."
+        ]
+      },
+      "notice/correction/retraction": {
+        "count": 2,
+        "examples": [
+          "Correction for Akhter et al., Amyloid-beta glycation induces neuronal mitochondrial dysfunction and Alzheimer's pathogenesis via VDAC1-depen",
+          "Corrigendum to \"Lysosome-targeted near-infrared fluorescent probe ROCL enables dynamic hypochlorous acid imaging in living cells and a mouse"
+        ]
+      },
+      "clinical/neuroimaging only, no molecular question": {
+        "count": 5,
+        "examples": [
+          "MRI-augmented p-tau217 estimation of tau burden in cognitively unimpaired adults.",
+          "A 2-Step Blood Neurofilament Algorithm for Biomarker-Supported Diagnosis of Amyotrophic Lateral Sclerosis.",
+          "Intelligent exogenous predictive networks for nonlinear Parkinson's disease model involving delay with effects of immunotherapy."
+        ]
+      },
+      "cancer focus": {
+        "count": 1,
+        "examples": [
+          "Development of Machine Learning Models Using Passive Acoustic Mapping and B-Mode Imaging to Assess and Predict Focused Ultrasound-Mediated B"
         ]
       },
       "excluded journal/domain": {
-        "count": 38,
+        "count": 40,
         "examples": [
-          "Behavioural and Biochemical Effects of Aqueous Ficus platyphylla Stem Bark Extract in Male and Female Drosophila melanogaster Carrying a Neu",
-          "Tangeretin, a Natural UPRmt Activator, Alleviates Parkinson's Disease Pathology by Modulating Neuroimmune Response and Reducing α-Synuclein ",
-          "Template-Defined Aβ42 Recognition and Amyloid Pathology Modulation by Nanoparticle Receptors."
+          "Gut-derived inflammation engages hippocampal adaptive blood-brain barrier response involving transthyretin.",
+          "A precision acetate-producing probiotic alters brain metabolism, reduces neuroinflammation, and modifies brain gene expression in pre-sympto",
+          "Gut microbiome depletion aggravates glial-mediated Alzheimer's disease pathology through inflammatory, metabolic, and proteostatic dysregula"
+        ]
+      },
+      "no neural context": {
+        "count": 2,
+        "examples": [
+          "ALSUntangled: #85 methylene blue.",
+          "Profilin 1 regulates the endoplasmic reticulum through distinct actin-dependent and innate immune signaling mechanisms"
         ]
       },
       "no mechanistic intersection": {
-        "count": 18,
+        "count": 12,
         "examples": [
-          "Cav3.1-Dependent Burst Firing of Dopaminergic Neurons Contributes to Depression-Like Behaviors in Parkinson's Disease.",
-          "Dysregulation of H3K9 methylation in the hippocampus of the APPswe/PS1ΔE9 mouse model of Alzheimer's disease.",
-          "Observer Agreement for a Novel Visual Rating Scale of Vermian Atrophy in Childhood Ataxia Telangiectasia."
-        ]
-      },
-      "non-preferred organism, no mammalian context": {
-        "count": 2,
-        "examples": [
-          "Ruthenium Red Impedes Huntingtin Aggregation and Alters Its Interaction with Membranes.",
-          "A Mycotoxin-Driven Vagal Mechanism for ALS-Spectrum Motor Neuron Disease: A Hypothesis Supported by Five Years of Case Documentation"
+          "Transplantation of human stem cell derived dopamine cells requires optimisation to improve cognitive impairments in a model of Parkinson's d",
+          "Feasibility and apparent safety of functional electrical stimulation-assisted cycling in amyotrophic lateral sclerosis and primary lateral s",
+          "A novel deep learning-based peak detection technique for in vivo metabolite analysis of triterpenoids from Eleutherococcus senticosus leaves"
         ]
       },
       "unrelated organ, no neural context": {
@@ -1948,66 +1951,52 @@
           "Parkinson's disease-associated genetic alterations disrupt behavior and diurnal activity in Drosophila melanogaster."
         ]
       },
-      "clinical/neuroimaging only, no molecular question": {
-        "count": 5,
-        "examples": [
-          "A 2-Step Blood Neurofilament Algorithm for Biomarker-Supported Diagnosis of Amyotrophic Lateral Sclerosis.",
-          "Intelligent exogenous predictive networks for nonlinear Parkinson's disease model involving delay with effects of immunotherapy.",
-          "Spatiotemporal Trajectories of Plasma Biomarkers and Diffusion MRI Metrics in Parkinson Disease."
-        ]
-      },
-      "pathogen/infection focus": {
+      "non-preferred organism, no mammalian context": {
         "count": 1,
         "examples": [
-          "Lipocalin-2 in neurological diseases: From molecular mechanisms and pathogenic roles to therapeutic strategies."
-        ]
-      },
-      "no neural context": {
-        "count": 1,
-        "examples": [
-          "Profilin 1 regulates the endoplasmic reticulum through distinct actin-dependent and innate immune signaling mechanisms"
+          "A Mycotoxin-Driven Vagal Mechanism for ALS-Spectrum Motor Neuron Disease: A Hypothesis Supported by Five Years of Case Documentation"
         ]
       }
     },
     "extracellular": {
       "topic not central": {
-        "count": 113,
+        "count": 114,
         "examples": [
-          "ER2001, an In Vivo Self-Assembled Small Interfering RNA Targeting Huntingtin in Huntington's Disease.",
-          "Endothelial CRBN Deficiency Aggravates Cerebral Edema after Traumatic Brain Injury through PDK1-Driven Epigenetic Reprogramming.",
-          "ADSCs/Exos-loaded 3D-printed scaffold promotes tissue repair after spinal cord injury."
-        ]
-      },
-      "excluded journal/domain": {
-        "count": 66,
-        "examples": [
-          "FGF2-engineered extracellular vesicles loaded in an ECM-mimetic hydrogel promote wound healing and attenuate scar formation via immunomodula",
-          "Sustained delivery of 3D-bioprinted stem cell-derived small extracellular vesicles promotes neural regeneration following traumatic brain in",
-          "3D culture-derived MSC EV facilitate repair by activating microglial autophagy in spinal cord injury."
-        ]
-      },
-      "notice/correction/retraction": {
-        "count": 10,
-        "examples": [
-          "Corrigendum to \"Astragalus membranaceus-derived exosomes alleviate traumatic brain injury by inhibiting SERPINE1/HIF-1α/NLRP3-mediated pyrop",
-          "Retraction Note: MiR-21 derived from the exosomes of MSCs regulates the death and differentiation of neurons in patients with spinal cord in",
-          "Corrigendum to \"Astragalus membranaceus-derived exosomes alleviate traumatic brain injury by inhibiting SERPINE1/HIF-1α/NLRP3-mediated pyrop"
-        ]
-      },
-      "herbal/natural-product": {
-        "count": 13,
-        "examples": [
-          "Astragalus membranaceus-derived exosomes alleviate traumatic brain injury by inhibiting SERPINE1/HIF-1α/NLRP3-mediated pyroptosis.",
-          "Astragalus membranaceus-derived exosomes alleviate traumatic brain injury by inhibiting SERPINE1/HIF-1α/NLRP3-mediated pyroptosis.",
-          "Reactive astrocyte-derived extracellular vesicles impair endothelial angiogenic function."
+          "Endothelial Extracellular Vesicles Reprogram Astrocytes and Improve Recovery in Mouse Focal Cerebral Ischemia.",
+          "Extracellular vesicles from the rostral ventrolateral medulla microenvironment regulate stress-induced hypertension via TNF-α-mediated modul",
+          "AAV-Delivered Bystander bioPROTAC Reduces α-Synuclein across Neuronal and Oligodendroglial Cell Populations."
         ]
       },
       "cancer focus": {
-        "count": 25,
+        "count": 23,
         "examples": [
           "ATG5-mediated autophagy in cancer-associated fibroblasts drives lung adenocarcinoma metastasis via the HMGB1/RAGE axis.",
           "Elevated miR-103b in exosomes derived from brain-metastatic triple-negative breast cancer cells remodels the brain pre-metastatic niche (PMN",
           "Tumor-derived extracellular vesicles deliver cytokines and modulate glioma immune response in a delivery-dependent manner."
+        ]
+      },
+      "excluded journal/domain": {
+        "count": 70,
+        "examples": [
+          "Both brefeldin A and latrunculin B treatment induces cytoplasmic aggregation of plasma membrane-associated proteins in epidermal cells, but ",
+          "Akkermansia muciniphila-derived extracellular vesicles alleviate colitis-related cognitive impairment via tryptophan metabolic reprogramming",
+          "Engineered macrophage exosome-modified lipid nanoparticles enable co-delivery of YTHDF2 siRNA and IFN-γ mRNA for glioblastoma immunotherapy."
+        ]
+      },
+      "notice/correction/retraction": {
+        "count": 9,
+        "examples": [
+          "Corrigendum to \"Astragalus membranaceus-derived exosomes alleviate traumatic brain injury by inhibiting SERPINE1/HIF-1α/NLRP3-mediated pyrop",
+          "Corrigendum to \"Astragalus membranaceus-derived exosomes alleviate traumatic brain injury by inhibiting SERPINE1/HIF-1α/NLRP3-mediated pyrop",
+          "Retraction Note: MiR-21 derived from the exosomes of MSCs regulates the death and differentiation of neurons in patients with spinal cord in"
+        ]
+      },
+      "herbal/natural-product": {
+        "count": 17,
+        "examples": [
+          "Astragalus membranaceus-derived exosomes alleviate traumatic brain injury by inhibiting SERPINE1/HIF-1α/NLRP3-mediated pyroptosis.",
+          "Dicer-dependent microRNA cargo of Schwann cell-derived extracellular vesicles mediates their therapeutic effect on diabetic peripheral neuro",
+          "Extracellular vesicle-derived ADSCs alleviate spiral ganglion neuron apoptosis and senescence in ARHL mice by inhibiting endoplasmic reticul"
         ]
       },
       "non-preferred organism (title)": {
@@ -2019,15 +2008,15 @@
         ]
       },
       "unrelated organ (title)": {
-        "count": 13,
+        "count": 11,
         "examples": [
           "TRAF7 Controls Small Extracellular Vesicle Secretion to Protect Against Colitis.",
-          "Context-Dependent Roles of Mouse Corneal Epithelial Cell-Derived Exosomes in Diabetic Corneal Wound Healing.",
-          "Perineural co-administration of bone marrow-derived extracellular vesicle fractions and mononuclear cells via a collagen vehicle in a rat ne"
+          "Perineural co-administration of bone marrow-derived extracellular vesicle fractions and mononuclear cells via a collagen vehicle in a rat ne",
+          "RANKL-inducible Arl8b effector RUFY4 drives HOPS-mediated lysosomal maturation and trafficking in osteoclasts."
         ]
       },
       "unrelated organ, no neural context": {
-        "count": 10,
+        "count": 11,
         "examples": [
           "Noncanonical role of copper ATPase ATP7B in cadmium detoxification via lysosomal adaptation.",
           "Cyclic Strain and Macrophage-Mediated Transport Govern Micron-Sized PM2.5 Translocation across the Air-Blood Barrier.",
@@ -2061,12 +2050,12 @@
   },
   "semantic": {
     "focus": {
-      "min": 0.0597,
-      "median": 0.1461,
+      "min": 0.0596,
+      "median": 0.146,
       "max": 0.1896,
       "weakest_shown": [
         [
-          0.0597,
+          0.0596,
           "JIP3 Downregulation Attenuates Retinal Ganglion Cell and Axonal Degeneration in Chronic Ocular Hypertension."
         ],
         [
@@ -2080,27 +2069,27 @@
       ]
     },
     "neurodevelopment": {
-      "min": 0.0357,
-      "median": 0.0932,
-      "max": 0.1056,
+      "min": 0.044,
+      "median": 0.088,
+      "max": 0.152,
       "weakest_shown": [
         [
-          0.0357,
-          "What Sukhareva Saw: Spiky Profiles, False Dichotomies, and the Case for a Regulatory Architecture of Autism."
+          0.044,
+          "Maternal immune activation imprints postnatal Treg insufficiency driving meningeal neuroinflammation and reversible auti"
         ],
         [
           0.0526,
           "Biomechanical determinants of region-specific diffuse axonal injury under combined translational-rotational loading in a"
         ],
         [
-          0.0627,
-          "The 16p11.2 microdeletion exacerbates neurodevelopmental alterations induced by early-life microbiome perturbation."
+          0.0637,
+          "Thalamocortical vulnerability in autism spectrum disorder: a computational model of CPEB4 mis-splicing."
         ]
       ]
     },
     "organelle": {
       "min": -0.0223,
-      "median": 0.0333,
+      "median": 0.0273,
       "max": 0.0606,
       "weakest_shown": [
         [
@@ -2108,12 +2097,12 @@
           "Megalin deficiency perturbs retinal homeostasis and photoreceptor outer segment processing in the retinal pigment epithe"
         ],
         [
-          0.0026,
-          "The Lysosomal Clock: Are We Only as Old as Our Lysosomes?"
+          -0.0129,
+          "Autolysosomal enhancer GHF201 attenuates pathophysiology in a mucopolysaccharidosis type I mouse model."
         ],
         [
-          0.0149,
-          "MCOLN1/TRPML1 regulates lysosomal acidification through Ca2+-CAMK2/CaMKII-DMXL1-mediated V-ATPase assembly in cellular a"
+          0.0027,
+          "The Lysosomal Clock: Are We Only as Old as Our Lysosomes?"
         ]
       ]
     },
@@ -2137,66 +2126,66 @@
       ]
     },
     "cytoskeleton": {
-      "min": -0.0349,
-      "median": 0.0526,
+      "min": -0.0348,
+      "median": 0.0233,
       "max": 0.1442,
       "weakest_shown": [
         [
-          -0.0349,
+          -0.0348,
           "APC regulates NSLIT2-induced internalization and signaling of the chemorepellent receptor, ROBO1."
+        ],
+        [
+          -0.0073,
+          "A practical schematic guide for interpreting autophagic flux using MAP1LC3/LC3 and SQSTM1/p62."
         ],
         [
           -0.0041,
           "HDAC6 inhibition promotes peripheral nerve development and regeneration via neurofilament acetylation."
-        ],
-        [
-          0.019,
-          "Axon initial segment barrier dysfunction impairs nbM-cortical cholinergic projections in Down syndrome human PSC-derived"
         ]
       ]
     },
     "ipsc": {
-      "min": -0.0291,
-      "median": 0.0664,
-      "max": 0.104,
+      "min": 0.0357,
+      "median": 0.0721,
+      "max": 0.1172,
       "weakest_shown": [
         [
-          -0.0291,
-          "A patient-derived ZC3HAV1 variant reveals a critical role for ZAP in anti-VZV immunity."
+          0.0357,
+          "ABCA7 deficiency compromises astrocytic lipid homeostasis and impairs neuronal support."
         ],
         [
-          -0.0133,
-          "STAT3 regulates basal cell identity and morphogenesis during early esophageal development."
+          0.0396,
+          "Vascular-perfusable human 3D brain-on-chip."
         ],
         [
-          0.0359,
-          "Mutant Huntingtin disrupts global DNA methylation in human iPSC-derived cerebral organoids."
+          0.0422,
+          "Validation of robust reference genes for circadian RT-qPCR analysis in human iPSC-derived neural progenitor cells."
         ]
       ]
     },
     "omics": {
-      "min": 0.0006,
-      "median": 0.039,
-      "max": 0.0696,
+      "min": -0.0027,
+      "median": 0.0384,
+      "max": 0.068,
       "weakest_shown": [
         [
-          0.0006,
-          "CNNreg: a convolutional neural network-based regression framework for bulk RNA-seq deconvolution."
+          -0.0027,
+          "Nucleus accumbens transcriptional networks converge on a shared program associated with stress resilience in male and fe"
         ],
         [
-          0.022,
-          "STIMA: An R Package for Image-based Spatial Transcriptomics Alignment."
+          0.0211,
+          "Integrative Transcriptomic Analysis Reveals Disease-Associated Cellular States and Intercellular Communication Networks "
         ],
         [
-          0.0229,
-          "Multimodal ageing signatures identify prediagnostic brain ageing and proteomic biomarkers in multiple sclerosis."
+          0.0329,
+          "Functional transcriptomic profile of mouse controlled cortical impact model of post-traumatic epilepsy with robust spont"
         ]
       ]
     },
     "imaging": {
       "min": -0.0071,
-      "median": 0.0539,
-      "max": 0.1071,
+      "median": 0.0448,
+      "max": 0.0901,
       "weakest_shown": [
         [
           -0.0071,
@@ -2207,61 +2196,61 @@
           "Depth-enhanced molecular imaging with two-photon oblique plane microscopy."
         ],
         [
-          0.0363,
+          0.0362,
           "Systematic evaluation of super-resolution methods in spatial transcriptomics."
         ]
       ]
     },
     "analysis-tools": {
       "min": 0.1213,
-      "median": 0.1517,
-      "max": 0.1851,
+      "median": 0.139,
+      "max": 0.1852,
       "weakest_shown": [
         [
           0.1213,
           "Accurate and fast segmentation of filaments and membranes in micrographs and tomograms with TARDIS-EM."
         ],
         [
-          0.1281,
-          "A Validated Interactive Google Colab Workflow for Segmentation and Quantitative Analysis of Multiplex Immunofluorescence"
+          0.1252,
+          "Large dataset cell morphology dynamic acquisition via an adapted document scanner for machine learning enabled autonomou"
         ],
         [
-          0.1318,
-          "Microbial cell-adaptive segmentation in quantitative phase imaging."
+          0.1281,
+          "A Validated Interactive Google Colab Workflow for Segmentation and Quantitative Analysis of Multiplex Immunofluorescence"
         ]
       ]
     },
     "signaling": {
-      "min": -0.0524,
-      "median": 0.0149,
-      "max": 0.0282,
+      "min": -0.0424,
+      "median": 0.015,
+      "max": 0.0453,
       "weakest_shown": [
         [
-          -0.0524,
-          "Modulatory effect of acarbose on dimethyl fumarate in multiple sclerosis: A potential role of gut-brain axis in restorin"
+          -0.0424,
+          "TBK1-associated ALS in a Norwegian population-based cohort."
         ],
         [
-          0.0056,
+          0.0057,
           "STING and mitochondrial dynamics disorder in acetamiprid induced neuroinflammation."
         ],
         [
-          0.0149,
-          "Norepinephrine modulates the microglial response and protects against MPTP-induced Parkinson's disease pathology through"
+          0.0059,
+          "Endogenous vasoactive intestinal peptide in the medial prefrontal cortex modulates methamphetamine-induced behavioral al"
         ]
       ]
     },
     "extracellular": {
-      "min": 0.0052,
-      "median": 0.05,
+      "min": -0.0188,
+      "median": 0.0499,
       "max": 0.0906,
       "weakest_shown": [
         [
-          0.0052,
-          "Circulating L1CAM-Enriched Extracellular Vesicle miR-190 b-5p Distinguishes Alzheimer's Disease from Other Dementias."
+          -0.0188,
+          "Activated Neutrophil-Derived Exosome Facilitates Hemorrhagic Transformation in Female Ischemic Stroke Mice by Regulating"
         ],
         [
-          0.0106,
-          "Crosstalk between exosomes and cellular senescence: A core vicious loop promoting α-synuclein pathology in Parkinson's d"
+          0.0052,
+          "Circulating L1CAM-Enriched Extracellular Vesicle miR-190 b-5p Distinguishes Alzheimer's Disease from Other Dementias."
         ],
         [
           0.0363,
@@ -2270,21 +2259,21 @@
       ]
     },
     "neurodegeneration": {
-      "min": -0.0047,
-      "median": 0.1003,
-      "max": 0.1343,
+      "min": 0.0124,
+      "median": 0.0702,
+      "max": 0.1342,
       "weakest_shown": [
         [
-          -0.0047,
-          "The cognitive-behavioural architecture of amyotrophic lateral sclerosis."
+          0.0124,
+          "Repeated low-intensity focused ultrasound combined with microbubbles induces microglial profile changes in the TgF344-AD"
         ],
         [
           0.0298,
           "Circulating L1CAM-Enriched Extracellular Vesicle miR-190 b-5p Distinguishes Alzheimer's Disease from Other Dementias."
         ],
         [
-          0.0702,
-          "HIV-1 Tat drives genotype-dependent neuroimmune programs that promote Parkinson Disease-like neurodegeneration in the hS"
+          0.0427,
+          "A multi-tissue genomic resource for amyotrophic lateral sclerosis."
         ]
       ]
     }
