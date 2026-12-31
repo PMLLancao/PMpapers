@@ -11,6 +11,8 @@ on:
       - "scripts/update_literature.py"
       - "config/search_config.json"
       - "tests/test_gates.py"
+      - "tests/test_reliability.py"
+      - "tests/known_bad_titles.json"
       - ".github/workflows/update-literature.yml"
 
 permissions:
@@ -48,7 +50,9 @@ jobs:
         run: pip install requests "fastembed==0.9.0" numpy
 
       - name: Relevance regression tests (block publishing if any fail)
-        run: python tests/test_gates.py
+        run: |
+          python tests/test_gates.py
+          python tests/test_reliability.py
         env:
           PAPERSCOPE_SEMANTIC: "0"
           PAPERSCOPE_FULLTEXT: "0"
@@ -68,3 +72,4 @@ jobs:
           git commit -m "Update PaperScope literature data"
           git pull --rebase origin main
           git push origin HEAD:main
+
